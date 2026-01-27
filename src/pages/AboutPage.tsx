@@ -3,6 +3,7 @@ import { Target, Eye, Award, Users, Lightbulb, Heart } from "lucide-react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import CTA from "@/components/home/CTA";
+import TeamSection from "@/components/about/TeamSection";
 
 const values = [
   { icon: Target, title: "Results-Driven", description: "We focus on delivering measurable outcomes that matter to your business." },
@@ -180,6 +181,8 @@ const AboutPage = () => {
             </div>
           </div>
         </section>
+
+        <TeamSection />
 
         <CTA />
       </main>
