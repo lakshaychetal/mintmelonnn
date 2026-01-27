@@ -1,5 +1,8 @@
 import { motion } from "framer-motion";
 import { Linkedin } from "lucide-react";
+import aneeshPhoto from "@/assets/team/aneesh.jpg";
+import dileeprajPhoto from "@/assets/team/dileepraj.jpg";
+import mridulPhoto from "@/assets/team/mridul.jpg";
 
 const teamMembers = [
   {
@@ -7,6 +10,7 @@ const teamMembers = [
     role: "CEO & Managing Partner",
     email: "dileepraj@mintmelon.in",
     linkedin: "https://www.linkedin.com/in/dileepraj-rajgopal/",
+    photo: dileeprajPhoto,
     initials: "DR",
     education: [
       "B.E. in Mechanical Engineering",
@@ -26,6 +30,7 @@ const teamMembers = [
     role: "Business Plan Consultant",
     email: "aneesh@mintmelon.in",
     linkedin: "https://www.linkedin.com/in/aneesh-gopalakrishnan/",
+    photo: aneeshPhoto,
     initials: "AG",
     education: [
       "B.E. in Mechanical Engineering",
@@ -45,6 +50,7 @@ const teamMembers = [
     role: "Marketing Director",
     email: "mridul@mintmelon.in",
     linkedin: "https://www.linkedin.com/in/mridulvijay/",
+    photo: mridulPhoto,
     initials: "MV",
     education: [
       "Masters in Advertising & PR from MICA, Ahmedabad",
@@ -90,14 +96,16 @@ const TeamSection = () => {
               transition={{ duration: 0.5, delay: index * 0.15 }}
               className="bg-card rounded-3xl border border-border overflow-hidden group hover:shadow-lg transition-shadow"
             >
-              {/* Header with avatar */}
+              {/* Header with photo */}
               <div className="bg-gradient-subtle p-8 text-center relative">
                 <div className="absolute inset-0 bg-gradient-mint opacity-5" />
                 <div className="relative">
-                  <div className="w-24 h-24 mx-auto rounded-full bg-gradient-mint flex items-center justify-center shadow-mint mb-4">
-                    <span className="text-primary-foreground font-serif text-2xl font-bold">
-                      {member.initials}
-                    </span>
+                  <div className="w-28 h-28 mx-auto rounded-full overflow-hidden border-4 border-background shadow-lg mb-4">
+                    <img 
+                      src={member.photo} 
+                      alt={member.name}
+                      className="w-full h-full object-cover object-top"
+                    />
                   </div>
                   <h3 className="font-serif text-xl font-bold">{member.name}</h3>
                   <p className="text-primary font-medium text-sm">{member.role}</p>
