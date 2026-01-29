@@ -12,80 +12,69 @@ const reasons = [
 
 const About = () => {
   return (
-    <section className="py-24 bg-secondary/30">
-      <div className="container mx-auto px-4">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
-          {/* Image/Visual */}
+    <section className="py-32 bg-secondary/30">
+      <div className="max-w-[1440px] mx-auto px-8 lg:px-16">
+        <div className="grid lg:grid-cols-2 gap-24 items-center">
           <motion.div
             initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
             className="relative"
           >
             <div className="relative aspect-square max-w-lg mx-auto">
-              {/* Background decorative elements */}
-              <div className="absolute inset-0 bg-gradient-mint rounded-3xl transform rotate-3 opacity-20" />
-              <div className="absolute inset-4 bg-gradient-melon rounded-3xl transform -rotate-2 opacity-15" />
-              
-              {/* Main visual container */}
-              <div className="relative h-full bg-card rounded-3xl border border-border overflow-hidden shadow-lg">
+              <div className="absolute inset-0 bg-gradient-mint rounded-[2.5rem] transform rotate-3 opacity-20" />
+              <div className="absolute inset-4 bg-gradient-melon rounded-[2.5rem] transform -rotate-2 opacity-15" />
+              <div className="relative h-full bg-card rounded-[2.5rem] border border-border overflow-hidden shadow-xl">
                 <div className="absolute inset-0 bg-gradient-to-br from-mint-light via-background to-melon-light" />
-                <div className="relative h-full flex items-center justify-center p-8">
+                <div className="relative h-full flex items-center justify-center p-12">
                   <div className="text-center">
-                    <div className="w-24 h-24 mx-auto mb-6 rounded-2xl bg-gradient-mint flex items-center justify-center shadow-mint">
-                      <span className="font-serif text-4xl font-bold text-primary-foreground">M</span>
+                    <div className="w-28 h-28 mx-auto mb-8 rounded-3xl bg-gradient-mint flex items-center justify-center shadow-mint">
+                      <span className="font-serif text-5xl font-bold text-primary-foreground">M</span>
                     </div>
-                    <h3 className="font-serif text-2xl font-bold mb-2">MintMelon</h3>
-                    <p className="text-muted-foreground">Business Consulting LLP</p>
+                    <h3 className="font-serif text-3xl font-bold mb-3">MintMelon</h3>
+                    <p className="text-muted-foreground text-lg">Business Consulting LLP</p>
                   </div>
                 </div>
               </div>
 
-              {/* Floating stats card */}
               <motion.div
                 animate={{ y: [0, -10, 0] }}
-                transition={{ duration: 3, repeat: Infinity }}
-                className="absolute -bottom-6 -right-6 bg-card rounded-2xl p-6 shadow-lg border border-border"
+                transition={{ duration: 4, repeat: Infinity }}
+                className="absolute -bottom-8 -right-8 bg-card rounded-3xl p-8 shadow-2xl border border-border"
               >
-                <div className="font-serif text-3xl font-bold text-primary">5+</div>
-                <div className="text-sm text-muted-foreground">Years of Excellence</div>
+                <div className="font-serif text-4xl font-bold text-primary">5+</div>
+                <div className="text-sm font-semibold text-muted-foreground uppercase tracking-wider">Years of Excellence</div>
               </motion.div>
             </div>
           </motion.div>
 
-          {/* Content */}
           <motion.div
             initial={{ opacity: 0, x: 40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
           >
-            <span className="text-primary font-medium text-sm uppercase tracking-wider">About Us</span>
-            <h2 className="font-serif text-3xl md:text-4xl font-bold mt-3 mb-6">
+            <span className="text-primary font-bold text-xs uppercase tracking-[0.2em]">About Us</span>
+            <h2 className="font-serif text-3xl md:text-5xl font-bold mt-5 mb-8 tracking-tight">
               Your Partner in <span className="text-gradient-mint">Business Excellence</span>
             </h2>
-            <p className="text-muted-foreground leading-relaxed mb-6">
-              MintMelon Business Consulting LLP is a dynamic consulting firm dedicated to helping 
+            <div className="space-y-6 mb-10 text-lg leading-relaxed text-muted-foreground">
+              <p>MintMelon Business Consulting LLP is a dynamic consulting firm dedicated to helping 
               businesses thrive in today's competitive landscape. We combine strategic expertise 
-              with innovative solutions to deliver transformative results.
-            </p>
-            <p className="text-muted-foreground leading-relaxed mb-8">
-              From startups seeking direction to established enterprises looking for optimization, 
-              our team brings the expertise and passion needed to drive meaningful growth.
-            </p>
+              with innovative solutions to deliver transformative results.</p>
+              <p>From startups seeking direction to established enterprises looking for optimization, 
+              our team brings the expertise and passion needed to drive meaningful growth.</p>
+            </div>
 
-            {/* Reasons list */}
-            <ul className="space-y-4 mb-8">
+            <ul className="space-y-5 mb-12">
               {reasons.map((reason, i) => (
-                <li key={i} className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                  <span className="text-foreground">{reason}</span>
+                <li key={i} className="flex items-center gap-4 text-lg">
+                  <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0" />
+                  <span className="text-foreground font-medium">{reason}</span>
                 </li>
               ))}
             </ul>
 
-            <Button asChild className="bg-gradient-mint shadow-mint hover:opacity-90">
+            <Button asChild size="lg" className="bg-gradient-mint shadow-mint hover:opacity-90 px-10 h-14 text-base">
               <Link to="/about">Learn More About Us</Link>
             </Button>
           </motion.div>

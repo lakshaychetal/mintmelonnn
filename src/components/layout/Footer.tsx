@@ -4,28 +4,28 @@ import { Mail, Phone, MapPin, Linkedin, Twitter, Instagram } from "lucide-react"
 const Footer = () => {
   return (
     <footer className="bg-foreground text-background border-t border-background/5">
-      <div className="max-w-[1440px] mx-auto px-8 lg:px-16 py-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
-          <div className="space-y-6">
+      <div className="max-w-[1440px] mx-auto px-8 lg:px-16 py-24">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16">
+          <div className="space-y-8">
             <Link to="/" className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-xl bg-gradient-mint flex items-center justify-center">
-                <span className="text-primary-foreground font-serif font-bold text-lg">M</span>
+              <div className="w-12 h-12 rounded-2xl bg-gradient-mint flex items-center justify-center">
+                <span className="text-primary-foreground font-serif font-bold text-2xl">M</span>
               </div>
-              <span className="font-serif font-bold text-xl tracking-tight">
+              <span className="font-serif font-bold text-2xl tracking-tight">
                 Mint<span className="text-melon">Melon</span>
               </span>
             </Link>
-            <p className="text-background/60 text-sm leading-relaxed max-w-xs">
+            <p className="text-background/60 text-base leading-relaxed max-w-xs">
               Empowering businesses, leaders, and brands for sustainable growth through strategic consulting and innovative solutions.
             </p>
           </div>
 
           <div>
-            <h4 className="font-serif font-semibold text-lg mb-6">Quick Links</h4>
-            <ul className="space-y-3">
+            <h4 className="font-serif font-bold text-xl mb-8">Quick Links</h4>
+            <ul className="space-y-4">
               {["Home", "About", "Services", "Contact"].map((link) => (
                 <li key={link}>
-                  <Link to={link === "Home" ? "/" : `/${link.toLowerCase()}`} className="text-background/60 hover:text-melon transition-colors text-sm">
+                  <Link to={link === "Home" ? "/" : `/${link.toLowerCase()}`} className="text-background/60 hover:text-melon transition-colors text-base font-medium">
                     {link}
                   </Link>
                 </li>
@@ -34,11 +34,11 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="font-serif font-semibold text-lg mb-6">Our Services</h4>
-            <ul className="space-y-3">
+            <h4 className="font-serif font-bold text-xl mb-8">Our Services</h4>
+            <ul className="space-y-4">
               {["Business Consulting", "Corporate Training", "Digital Marketing"].map((service) => (
                 <li key={service}>
-                  <Link to="/services" className="text-background/60 hover:text-melon transition-colors text-sm">
+                  <Link to="/services" className="text-background/60 hover:text-melon transition-colors text-base font-medium">
                     {service}
                   </Link>
                 </li>
@@ -47,36 +47,36 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="font-serif font-semibold text-lg mb-6">Contact Us</h4>
-            <ul className="space-y-4">
-              <li className="flex items-center gap-3 text-background/60 text-sm">
-                <Mail className="w-4 h-4 text-melon" />
+            <h4 className="font-serif font-bold text-xl mb-8">Contact Us</h4>
+            <ul className="space-y-5">
+              <li className="flex items-center gap-4 text-background/60 text-base">
+                <Mail className="w-5 h-5 text-melon" />
                 hello@mintmelon.in
               </li>
-              <li className="flex items-center gap-3 text-background/60 text-sm">
-                <Phone className="w-4 h-4 text-melon" />
+              <li className="flex items-center gap-4 text-background/60 text-base">
+                <Phone className="w-5 h-5 text-melon" />
                 +91 98765 43210
               </li>
-              <li className="flex items-start gap-3 text-background/60 text-sm">
-                <MapPin className="w-4 h-4 text-melon mt-0.5" />
-                Mumbai, India
+              <li className="flex items-start gap-4 text-background/60 text-base">
+                <MapPin className="w-5 h-5 text-melon mt-1" />
+                Mumbai, Maharashtra, India
               </li>
             </ul>
-            <div className="flex gap-3.5 mt-8">
+            <div className="flex gap-4 mt-10">
               {[Linkedin, Twitter, Instagram].map((Icon, i) => (
-                <a key={i} href="#" className="w-9 h-9 rounded-lg bg-background/5 border border-background/10 flex items-center justify-center hover:bg-melon transition-all group">
-                  <Icon className="w-4 h-4" />
+                <a key={i} href="#" className="w-11 h-11 rounded-xl bg-background/5 border border-background/10 flex items-center justify-center hover:bg-melon transition-all group">
+                  <Icon className="w-5 h-5 group-hover:scale-110 transition-transform" />
                 </a>
               ))}
             </div>
           </div>
         </div>
 
-        <div className="mt-20 pt-8 border-t border-background/10 flex flex-col md:flex-row justify-between items-center gap-4 text-background/40 text-xs">
-          <p>© {new Date().getFullYear()} MintMelon Business Consulting LLP.</p>
-          <div className="flex gap-6">
+        <div className="mt-24 pt-8 border-t border-background/10 flex flex-col md:flex-row justify-between items-center gap-6 text-background/40 text-sm font-medium">
+          <p>© {new Date().getFullYear()} MintMelon Business Consulting LLP. All rights reserved.</p>
+          <div className="flex gap-8">
             <span className="hover:text-melon cursor-pointer transition-colors">Privacy Policy</span>
-            <span className="hover:text-melon cursor-pointer transition-colors">Terms</span>
+            <span className="hover:text-melon cursor-pointer transition-colors">Terms of Service</span>
           </div>
         </div>
       </div>

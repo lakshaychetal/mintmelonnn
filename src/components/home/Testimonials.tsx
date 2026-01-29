@@ -24,9 +24,11 @@ const testimonials = [
 
 const Testimonials = () => {
   return (
-    <section className="py-24 bg-background">
-      <div className="container mx-auto px-4">
-        {/* Header */}
+    <section className="py-32 bg-background">
+      {/* 1440px Grid Alignment */}
+      <div className="max-w-[1440px] mx-auto px-8 lg:px-16">
+        
+        {/* Header - Consistent with Services spacing */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -34,17 +36,17 @@ const Testimonials = () => {
           transition={{ duration: 0.6 }}
           className="text-center max-w-2xl mx-auto mb-16"
         >
-          <span className="text-primary font-medium text-sm uppercase tracking-wider">Testimonials</span>
-          <h2 className="font-serif text-3xl md:text-4xl font-bold mt-3 mb-4">
+          <span className="text-primary font-bold text-xs uppercase tracking-[0.2em]">Testimonials</span>
+          <h2 className="font-serif text-3xl md:text-4xl font-bold mt-4 mb-4 tracking-tight">
             What Our Clients Say
           </h2>
-          <p className="text-muted-foreground">
+          <p className="text-muted-foreground text-sm md:text-base">
             Don't just take our word for it. Here's what our partners have to say about working with us.
           </p>
         </motion.div>
 
-        {/* Testimonials Grid */}
-        <div className="grid md:grid-cols-3 gap-8">
+        {/* Testimonials Grid - Gap-10 for airy spacing */}
+        <div className="grid md:grid-cols-3 gap-10">
           {testimonials.map((testimonial, index) => (
             <motion.div
               key={testimonial.author}
@@ -52,28 +54,29 @@ const Testimonials = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="relative bg-card rounded-2xl p-8 border border-border"
+              /* Updated Card Styling: rounded-3xl, p-10, and smooth hover shadow/border */
+              className="group relative bg-card rounded-3xl p-10 border border-border hover:border-primary/30 transition-all duration-500 hover:shadow-2xl"
             >
-              {/* Quote icon */}
-              <div className="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center mb-6">
-                <Quote className="w-5 h-5 text-primary" />
+              {/* Quote icon - Matched with Services icon size/style */}
+              <div className="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center mb-8 group-hover:bg-primary/10 transition-colors">
+                <Quote className="w-7 h-7 text-primary" />
               </div>
 
-              {/* Quote text */}
-              <p className="text-foreground leading-relaxed mb-6">
+              {/* Quote text - Kept standard size as per request */}
+              <p className="text-foreground text-sm md:text-base leading-relaxed mb-8 italic">
                 "{testimonial.quote}"
               </p>
 
-              {/* Author */}
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-gradient-mint flex items-center justify-center">
-                  <span className="text-primary-foreground font-semibold text-sm">
+              {/* Author Info */}
+              <div className="flex items-center gap-4 mt-auto">
+                <div className="w-12 h-12 rounded-full bg-gradient-mint flex items-center justify-center shadow-md">
+                  <span className="text-primary-foreground font-bold text-sm">
                     {testimonial.avatar}
                   </span>
                 </div>
                 <div>
-                  <div className="font-semibold text-foreground">{testimonial.author}</div>
-                  <div className="text-sm text-muted-foreground">{testimonial.role}</div>
+                  <div className="font-bold text-foreground text-sm md:text-base">{testimonial.author}</div>
+                  <div className="text-xs md:text-sm text-muted-foreground">{testimonial.role}</div>
                 </div>
               </div>
             </motion.div>

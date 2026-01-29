@@ -23,7 +23,7 @@ const Header = () => {
             <img src="/final.png" alt="MintMelon Logo" className="h-12 w-auto object-contain" />
           </Link>
 
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-10">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -44,7 +44,7 @@ const Header = () => {
           </nav>
 
           <div className="hidden md:block">
-            <Button asChild className="bg-gradient-mint hover:opacity-90 shadow-mint transition-all h-10 px-6">
+            <Button asChild className="bg-gradient-mint hover:opacity-90 shadow-mint transition-all px-8 h-11">
               <Link to="/contact">Book Consultation</Link>
             </Button>
           </div>
@@ -63,18 +63,18 @@ const Header = () => {
             exit={{ opacity: 0, height: 0 }}
             className="md:hidden bg-background border-t"
           >
-            <nav className="max-w-[1440px] mx-auto px-8 py-6 flex flex-col gap-4">
+            <nav className="max-w-[1440px] mx-auto px-8 py-10 flex flex-col gap-6">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   to={link.href}
                   onClick={() => setIsOpen(false)}
-                  className={`text-lg font-medium ${location.pathname === link.href ? "text-primary" : "text-muted-foreground"}`}
+                  className={`text-xl font-medium ${location.pathname === link.href ? "text-primary" : "text-muted-foreground"}`}
                 >
                   {link.label}
                 </Link>
               ))}
-              <Button asChild className="bg-gradient-mint mt-4 w-full h-11">
+              <Button asChild className="bg-gradient-mint mt-4 w-full h-14 text-lg">
                 <Link to="/contact" onClick={() => setIsOpen(false)}>Book Consultation</Link>
               </Button>
             </nav>
