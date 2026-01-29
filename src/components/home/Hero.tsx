@@ -52,13 +52,22 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             className="flex flex-col sm:flex-row gap-6 justify-center"
           >
-            <Button asChild size="lg" className="bg-gradient-mint shadow-mint hover:opacity-90 text-base px-10 h-14">
+            <Button
+              asChild
+              size="lg"
+              className="bg-gradient-mint text-primary-foreground shadow-lg shadow-mint/20 hover:shadow-xl hover:shadow-mint/40 hover:-translate-y-1 transition-all duration-300 text-base px-10 h-14"
+            >
               <Link to="/contact">
                 Book a Consultation
                 <ArrowRight className="ml-2 w-4 h-4" />
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="text-base px-10 h-14 border-2">
+            <Button
+              asChild
+              size="lg"
+              variant="outline"
+              className="text-base px-10 h-14 border-2 bg-background/50 hover:bg-background hover:border-melon hover:text-melon transition-all duration-300"
+            >
               <Link to="/services">Explore Services</Link>
             </Button>
           </motion.div>

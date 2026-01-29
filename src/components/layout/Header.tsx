@@ -44,7 +44,10 @@ const Header = () => {
           </nav>
 
           <div className="hidden md:block">
-            <Button asChild className="bg-gradient-mint hover:opacity-90 shadow-mint transition-all px-8 h-11">
+            <Button
+              asChild
+              className="bg-gradient-mint shadow-lg shadow-mint/20 hover:shadow-xl hover:shadow-mint/40 hover:-translate-y-0.5 transition-all duration-300 px-8 h-11"
+            >
               <Link to="/contact">Book Consultation</Link>
             </Button>
           </div>

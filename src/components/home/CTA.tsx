@@ -28,13 +28,20 @@ const CTA = () => {
             </div>
             
             <div className="lg:col-span-2 flex flex-col sm:flex-row gap-5 justify-center lg:justify-end">
-              <Button asChild className="bg-gradient-mint text-primary-foreground shadow-mint hover:opacity-90 h-16 px-10 text-lg rounded-2xl">
+              <Button
+                asChild
+                className="bg-gradient-mint text-primary-foreground shadow-lg shadow-mint/20 hover:shadow-xl hover:shadow-mint/40 hover:-translate-y-1 transition-all duration-300 h-16 px-10 text-lg rounded-2xl"
+              >
                 <Link to="/contact">
                   Schedule Consultation
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </Link>
               </Button>
-              <Button asChild variant="outline" className="border-2 border-border hover:border-primary hover:text-primary h-16 px-10 text-lg rounded-2xl">
+              <Button
+                asChild
+                variant="outline"
+                className="border-2 border-border hover:border-melon hover:text-melon hover:bg-melon/5 transition-all duration-300 h-16 px-10 text-lg rounded-2xl"
+              >
                 <Link to="/services">View Services</Link>
               </Button>
             </div>
