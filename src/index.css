@@ -204,4 +204,41 @@
       transform: rotate(360deg);
     }
   }
+  .animated-border-card {
+    position: relative;
+    overflow: hidden; /* Keeps the shine contained within the card */
+    border: 2px solid transparent;
+  }
+
+  /* The Continuous Shine Effect */
+  .animated-border-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -150%; /* Start position */
+    width: 60%; /* Slightly wider for a softer sweep */
+    height: 100%;
+    background: linear-gradient(
+      to right,
+      transparent,
+      rgba(255, 255, 255, 0.4), /* White shine */
+      transparent
+    );
+    transform: skewX(-25deg);
+    /* Set to infinite to make it continuous */
+    animation: continuous-shine 3s infinite linear;
+    pointer-events: none; /* Ensures the effect doesn't block clicks */
+  }
+
+  @keyframes continuous-shine {
+    0% {
+      left: -150%;
+    }
+    25% {
+      left: 150%; /* Sweep finishes early in the timeline to create a pause */
+    }
+    100% {
+      left: 150%; /* Stays at the end for the remainder of the 4s duration */
+    }
+  }
 }
