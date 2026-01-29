@@ -95,7 +95,7 @@ const Hero = () => {
       </div>
 
       {/* Scroll Indicator */}
-      <motion.div
+      {/* <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1 }}
@@ -108,7 +108,7 @@ const Hero = () => {
             className="w-1.5 h-1.5 rounded-full bg-primary"
           />
         </div>
-      </motion.div>
+      </motion.div> */}
     </section>
   );
 };
