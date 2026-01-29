@@ -15,16 +15,16 @@
     --popover: 0 0% 100%;
     --popover-foreground: 220 20% 15%;
 
-    --primary: 158 64% 42%;
+    --primary: 150 70% 45%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 158 30% 95%;
-    --secondary-foreground: 158 64% 32%;
+    --secondary: 150 30% 95%;
+    --secondary-foreground: 150 70% 35%;
 
     --muted: 220 14% 96%;
     --muted-foreground: 220 10% 46%;
 
-    --accent: 16 85% 62%;
+    --accent: 36 95% 55%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
@@ -32,32 +32,32 @@
 
     --border: 220 13% 91%;
     --input: 220 13% 91%;
-    --ring: 158 64% 42%;
+    --ring: 150 70% 45%;
 
     --radius: 0.75rem;
 
     /* Custom tokens */
-    --mint: 158 64% 42%;
-    --mint-light: 158 50% 94%;
-    --mint-dark: 158 64% 32%;
-    --melon: 16 85% 62%;
-    --melon-light: 16 85% 95%;
-    --melon-dark: 16 75% 50%;
+    --mint: 150 70% 45%;
+    --mint-light: 150 50% 95%;
+    --mint-dark: 150 70% 35%;
+    --melon: 36 95% 55%;
+    --melon-light: 36 95% 95%;
+    --melon-dark: 36 95% 45%;
     --slate: 220 20% 25%;
     --slate-light: 220 14% 96%;
 
     /* Gradients */
-    --gradient-mint: linear-gradient(135deg, hsl(158 64% 42%) 0%, hsl(158 50% 55%) 100%);
-    --gradient-melon: linear-gradient(135deg, hsl(16 85% 62%) 0%, hsl(25 90% 55%) 100%);
-    --gradient-hero: linear-gradient(135deg, hsl(158 64% 42%) 0%, hsl(170 60% 40%) 50%, hsl(16 85% 62%) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(158 50% 98%) 0%, hsl(0 0% 100%) 100%);
+    --gradient-mint: linear-gradient(135deg, hsl(150 70% 45%) 0%, hsl(150 60% 55%) 100%);
+    --gradient-melon: linear-gradient(135deg, hsl(36 95% 55%) 0%, hsl(45 95% 55%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(150 70% 45%) 0%, hsl(160 60% 40%) 50%, hsl(36 95% 55%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(150 50% 98%) 0%, hsl(0 0% 100%) 100%);
 
     /* Shadows */
     --shadow-sm: 0 2px 8px -2px hsl(220 20% 15% / 0.08);
     --shadow-md: 0 8px 24px -4px hsl(220 20% 15% / 0.12);
     --shadow-lg: 0 16px 48px -8px hsl(220 20% 15% / 0.15);
-    --shadow-mint: 0 8px 32px -8px hsl(158 64% 42% / 0.35);
-    --shadow-melon: 0 8px 32px -8px hsl(16 85% 62% / 0.35);
+    --shadow-mint: 0 8px 32px -8px hsl(150 70% 45% / 0.35);
+    --shadow-melon: 0 8px 32px -8px hsl(36 95% 55% / 0.35);
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -79,16 +79,16 @@
     --popover: 220 20% 12%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 158 55% 50%;
+    --primary: 150 55% 50%;
     --primary-foreground: 220 20% 8%;
 
     --secondary: 220 20% 18%;
-    --secondary-foreground: 158 55% 50%;
+    --secondary-foreground: 150 55% 50%;
 
     --muted: 220 20% 18%;
     --muted-foreground: 220 10% 60%;
 
-    --accent: 16 80% 58%;
+    --accent: 36 90% 55%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62.8% 30.6%;
@@ -96,14 +96,14 @@
 
     --border: 220 20% 20%;
     --input: 220 20% 20%;
-    --ring: 158 55% 50%;
+    --ring: 150 55% 50%;
 
-    --mint: 158 55% 50%;
-    --mint-light: 158 40% 20%;
-    --mint-dark: 158 55% 40%;
-    --melon: 16 80% 58%;
-    --melon-light: 16 60% 20%;
-    --melon-dark: 16 80% 48%;
+    --mint: 150 55% 50%;
+    --mint-light: 150 40% 20%;
+    --mint-dark: 150 55% 40%;
+    --melon: 36 90% 55%;
+    --melon-light: 36 60% 20%;
+    --melon-dark: 36 80% 48%;
     --slate: 220 14% 85%;
     --slate-light: 220 20% 15%;
 
