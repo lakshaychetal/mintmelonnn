@@ -18,7 +18,7 @@ const Hero = () => {
             className="inline-flex items-center gap-2 bg-secondary px-5 py-2 rounded-full mb-10"
           >
             <Sparkles className="w-4 h-4 text-primary" />
-            <span className="text-sm font-semibold text-secondary-foreground uppercase tracking-wider">
+            <span className="text-sm font-semibold text-secondary-foreground uppercase tracking-wider text-[hsl(150,60%,55%)]">
               Trusted by 100+ Businesses
             </span>
           </motion.div>
@@ -55,7 +55,7 @@ const Hero = () => {
             <Button
               asChild
               size="lg"
-              className="bg-gradient-mint text-primary-foreground shadow-lg shadow-mint/20 hover:shadow-xl hover:shadow-mint/40 hover:-translate-y-1 transition-all duration-300 text-base px-10 h-14"
+              className="bg-gradient-mint button-shine text-primary-foreground shadow-lg shadow-mint/20 hover:shadow-xl hover:shadow-mint/40 hover:-translate-y-1 transition-all duration-300 text-base px-10 h-14"
             >
               <Link to="/contact">
                 Book a Consultation
