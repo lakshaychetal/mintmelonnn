@@ -63,7 +63,21 @@ const ContactPage = () => {
             >
               <span className="text-primary font-medium text-sm uppercase tracking-wider">Contact Us</span>
               <h1 className="font-serif text-4xl md:text-5xl font-bold mt-4 mb-6">
-                Let's Start a <span className="text-gradient-mint">Conversation</span>
+                Let's Start a{" "}
+                <span
+                  role="button"
+                  tabIndex={0}
+                  onClick={() => document.getElementById("name")?.focus()}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      document.getElementById("name")?.focus();
+                    }
+                  }}
+                  className="cursor-pointer bg-clip-text text-transparent bg-gradient-mint hover:bg-gradient-melon transition-all duration-500 inline-block"
+                >
+                  Conversation
+                </span>
               </h1>
               <p className="text-lg text-muted-foreground">
                 Ready to transform your business? Get in touch with our team to schedule 

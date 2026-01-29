@@ -15,7 +15,7 @@ const services = [
     title: "Corporate Training",
     description: "Transform your workforce with leadership development programs and wealth management workshops.",
     features: ["Leadership Development", "Wealth Management", "Team Building"],
-    color: "melon",
+    color: "primary",
   },
   {
     icon: Megaphone,

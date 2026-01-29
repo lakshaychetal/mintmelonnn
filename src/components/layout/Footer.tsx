@@ -8,12 +8,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16">
           <div className="space-y-8">
             <Link to="/" className="flex items-center gap-2">
-              <div className="w-12 h-12 rounded-2xl bg-gradient-mint flex items-center justify-center">
-                <span className="text-primary-foreground font-serif font-bold text-2xl">M</span>
-              </div>
-              <span className="font-serif font-bold text-2xl tracking-tight">
-                Mint<span className="text-melon">Melon</span>
-              </span>
+              <img src="/final.png" alt="MintMelon Logo" className="h-14 w-auto object-contain" />
             </Link>
             <p className="text-background/60 text-base leading-relaxed max-w-xs">
               Empowering businesses, leaders, and brands for sustainable growth through strategic consulting and innovative solutions.
