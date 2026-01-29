@@ -53,9 +53,9 @@ const Services = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="group relative bg-card rounded-3xl p-10 border border-border hover:border-primary/30 transition-all duration-500 hover:shadow-melon"
+              className="group relative bg-card rounded-3xl p-10 border border-border hover:border-melon/50 transition-all duration-500 hover:shadow-melon"
             >
-              <div className={`w-16 h-16 rounded-2xl flex items-center justify-center mb-8 ${service.color === "melon" ? "bg-melon-light text-melon" : "bg-secondary text-primary"}`}>
+              <div className={`w-16 h-16 rounded-2xl flex items-center justify-center mb-8 transition-colors duration-500 ${service.color === "melon" ? "bg-melon-light text-melon" : "bg-secondary text-primary group-hover:bg-melon-light group-hover:text-melon"}`}>
                 <service.icon className="w-8 h-8" />
               </div>
               <h3 className="font-serif text-2xl font-bold mb-4">{service.title}</h3>
@@ -63,14 +63,14 @@ const Services = () => {
               <ul className="space-y-3 mb-10">
                 {service.features.map((feature) => (
                   <li key={feature} className="flex items-center gap-3 text-sm font-medium text-foreground">
-                    <div className="w-2 h-2 rounded-full bg-primary" />
+                    <div className="w-2 h-2 rounded-full bg-primary group-hover:bg-melon transition-colors duration-500" />
                     {feature}
                   </li>
                 ))}
               </ul>
-              <Link to="/services" className="inline-flex items-center text-base font-bold text-primary hover:text-melon transition-colors">
+              <Link to="/services" className="inline-flex items-center text-base font-bold text-primary group-hover:text-melon transition-colors duration-500">
                 Learn More
-                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-2 transition-transform" />
+                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-2 transition-transform duration-500" />
               </Link>
             </motion.div>
           ))}

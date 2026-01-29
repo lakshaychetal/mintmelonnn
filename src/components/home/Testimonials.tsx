@@ -55,11 +55,11 @@ const Testimonials = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               /* Updated Card Styling: rounded-3xl, p-10, and smooth hover shadow/border */
-              className="group relative bg-card rounded-3xl p-10 border border-border hover:border-primary/30 transition-all duration-500 hover:shadow-2xl"
+              className="group relative bg-card rounded-3xl p-10 border border-border hover:border-melon/50 transition-all duration-500 hover:shadow-melon"
             >
               {/* Quote icon - Matched with Services icon size/style */}
-              <div className="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center mb-8 group-hover:bg-primary/10 transition-colors">
-                <Quote className="w-7 h-7 text-primary" />
+              <div className="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center mb-8 group-hover:bg-melon-light transition-colors duration-500">
+                <Quote className="w-7 h-7 text-primary group-hover:text-melon transition-colors duration-500" />
               </div>
 
               {/* Quote text - Kept standard size as per request */}
@@ -69,10 +69,14 @@ const Testimonials = () => {
 
               {/* Author Info */}
               <div className="flex items-center gap-4 mt-auto">
-                <div className="w-12 h-12 rounded-full bg-gradient-mint flex items-center justify-center shadow-md">
-                  <span className="text-primary-foreground font-bold text-sm">
-                    {testimonial.avatar}
-                  </span>
+                <div className="relative w-12 h-12 rounded-full overflow-hidden shadow-md">
+                  <div className="absolute inset-0 bg-gradient-mint transition-opacity duration-500 opacity-100 group-hover:opacity-0" />
+                  <div className="absolute inset-0 bg-gradient-melon transition-opacity duration-500 opacity-0 group-hover:opacity-100" />
+                  <div className="relative z-10 w-full h-full flex items-center justify-center">
+                    <span className="text-primary-foreground font-bold text-sm">
+                      {testimonial.avatar}
+                    </span>
+                  </div>
                 </div>
                 <div>
                   <div className="font-bold text-foreground text-sm md:text-base">{testimonial.author}</div>

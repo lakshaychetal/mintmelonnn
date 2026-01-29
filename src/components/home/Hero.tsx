@@ -83,7 +83,7 @@ const Hero = () => {
               { value: "95%", label: "Client Satisfaction" },
             ].map((stat, i) => (
               <div key={i} className="text-center p-6 rounded-2xl animated-border-card bg-card/50">
-                <div className="font-serif text-4xl font-bold text-primary">{stat.value}</div>
+                <div className="font-serif text-4xl font-bold bg-gradient-to-r from-mint to-melon bg-clip-text text-transparent">{stat.value}</div>
                 <div className="text-sm font-medium text-muted-foreground mt-2 uppercase tracking-wide">{stat.label}</div>
               </div>
             ))}
