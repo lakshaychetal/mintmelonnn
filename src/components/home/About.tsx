@@ -28,21 +28,27 @@ const About = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-mint-light via-background to-melon-light" />
                 <div className="relative h-full flex items-center justify-center p-12">
                   <div className="text-center">
-                    <div className="w-28 h-28 mx-auto mb-8 rounded-3xl bg-gradient-mint flex items-center justify-center shadow-mint">
-                      <span className="font-serif text-5xl font-bold text-primary-foreground">M</span>
-                    </div>
-                    <h3 className="font-serif text-3xl font-bold mb-3">MintMelon</h3>
+                    <img 
+                      src="/favicon.png" 
+                      alt="MintMelon" 
+                      className="w-28 h-28 mx-auto mb-8 rounded-3xl shadow-mint object-cover"
+                    />
+                    <h3 className="font-serif text-3xl font-bold mb-3">
+                      <span className="text-primary">Mint</span>
+                      <span className="text-melon">Melon</span>
+                    </h3>
                     <p className="text-muted-foreground text-lg">Business Consulting LLP</p>
                   </div>
                 </div>
               </div>
 
               <motion.div
-                animate={{ y: [0, -10, 0] }}
-                transition={{ duration: 4, repeat: Infinity }}
-                className="absolute -bottom-8 -right-8 bg-card rounded-3xl p-8 shadow-2xl border border-border"
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                className="!absolute -bottom-8 -right-8 bg-card rounded-3xl p-8 shadow-2xl animated-border-card"
               >
-                <div className="font-serif text-4xl font-bold text-primary">5+</div>
+                <div className="font-serif text-4xl font-bold bg-gradient-to-r from-mint to-melon bg-clip-text text-transparent">5+</div>
                 <div className="text-sm font-semibold text-muted-foreground uppercase tracking-wider">Years of Excellence</div>
               </motion.div>
             </div>
@@ -74,7 +80,11 @@ const About = () => {
               ))}
             </ul>
 
-            <Button asChild size="lg" className="bg-gradient-mint shadow-mint hover:opacity-90 px-10 h-14 text-base">
+            <Button 
+              asChild 
+              size="lg" 
+              className="bg-gradient-mint button-shine text-primary-foreground shadow-lg shadow-mint/20 hover:shadow-xl hover:shadow-mint/40 hover:-translate-y-1 transition-all duration-300 px-10 h-14 text-base"
+            >
               <Link to="/about">Learn More About Us</Link>
             </Button>
           </motion.div>

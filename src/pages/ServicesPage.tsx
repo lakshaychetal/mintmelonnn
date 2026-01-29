@@ -109,7 +109,7 @@ const ServicesPage = () => {
                     {service.features.map((feature) => (
                       <div key={feature.title} className="flex gap-4">
                         <div className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center flex-shrink-0">
-                          <feature.icon className="w-5 h-5 text-primary" />
+                          <feature.icon className={`w-5 h-5 ${service.color === 'melon' ? 'text-melon' : 'text-primary'}`} />
                         </div>
                         <div>
                           <h4 className="font-semibold mb-1">{feature.title}</h4>
@@ -126,7 +126,11 @@ const ServicesPage = () => {
                       {service.industries.map((industry) => (
                         <span
                           key={industry}
-                          className="px-3 py-1 rounded-full text-sm bg-secondary text-secondary-foreground"
+                          className={`px-3 py-1 rounded-full text-sm ${
+                            service.color === "melon" 
+                              ? "bg-melon-light text-melon-dark" 
+                              : "bg-secondary text-secondary-foreground"
+                          }`}
                         >
                           {industry}
                         </span>
@@ -134,7 +138,14 @@ const ServicesPage = () => {
                     </div>
                   </div>
 
-                  <Button asChild className="bg-gradient-mint shadow-mint hover:opacity-90">
+                  <Button 
+                    asChild 
+                    className={`h-12 px-8 button-shine text-primary-foreground shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ${
+                      service.color === "melon"
+                        ? "bg-gradient-melon shadow-melon/20 hover:shadow-melon/40"
+                        : "bg-gradient-mint shadow-mint/20 hover:shadow-mint/40"
+                    }`}
+                  >
                     <Link to="/contact">Get Started</Link>
                   </Button>
                 </motion.div>

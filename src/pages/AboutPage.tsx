@@ -48,7 +48,7 @@ const AboutPage = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
-                className="bg-secondary/30 rounded-3xl p-10"
+                className="bg-mint-light rounded-3xl p-10"
               >
                 <div className="w-14 h-14 rounded-xl bg-gradient-mint flex items-center justify-center mb-6">
                   <Target className="w-7 h-7 text-primary-foreground" />
@@ -120,16 +120,16 @@ const AboutPage = () => {
 
         {/* Why Choose Us */}
         <section className="py-20">
-          <div className="container mx-auto px-4">
+          <div className="max-w-[1440px] mx-auto px-8 lg:px-16">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
               <motion.div
                 initial={{ opacity: 0, x: -30 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
               >
-                <span className="text-primary font-medium text-sm uppercase tracking-wider">Why Choose Us</span>
-                <h2 className="font-serif text-3xl md:text-4xl font-bold mt-3 mb-8">
-                  Experience the MintMelon Difference
+                <span className="text-melon font-bold text-sm uppercase tracking-wider">Why Choose Us</span>
+                <h2 className="font-serif text-3xl md:text-5xl font-bold mt-3 mb-8">
+                  Experience the <span className="text-melon">MintMelon</span> Difference
                 </h2>
                 
                 <div className="space-y-6">
@@ -140,12 +140,12 @@ const AboutPage = () => {
                     { title: "Measurable Results", desc: "We focus on KPIs and metrics that demonstrate real impact." },
                   ].map((item, i) => (
                     <div key={i} className="flex gap-4">
-                      <div className="w-8 h-8 rounded-full bg-secondary flex items-center justify-center flex-shrink-0">
-                        <Award className="w-4 h-4 text-primary" />
+                      <div className="w-10 h-10 rounded-full bg-melon-light flex items-center justify-center flex-shrink-0">
+                        <Award className="w-5 h-5 text-melon" />
                       </div>
                       <div>
-                        <h4 className="font-semibold mb-1">{item.title}</h4>
-                        <p className="text-muted-foreground text-sm">{item.desc}</p>
+                        <h4 className="font-semibold text-lg mb-1">{item.title}</h4>
+                        <p className="text-muted-foreground text-base">{item.desc}</p>
                       </div>
                     </div>
                   ))}
@@ -159,9 +159,9 @@ const AboutPage = () => {
                 className="relative"
               >
                 <div className="aspect-square max-w-md mx-auto relative">
-                  <div className="absolute inset-0 bg-gradient-mint rounded-3xl transform rotate-3 opacity-20" />
-                  <div className="absolute inset-4 bg-gradient-melon rounded-3xl transform -rotate-2 opacity-15" />
-                  <div className="relative h-full bg-card rounded-3xl border border-border p-8 flex flex-col justify-center">
+                  <div className="absolute inset-0 bg-gradient-melon rounded-3xl transform rotate-3 opacity-20" />
+                  <div className="absolute inset-4 bg-gradient-mint rounded-3xl transform -rotate-2 opacity-15" />
+                  <div className="relative h-full bg-card rounded-3xl border border-melon/20 p-8 flex flex-col justify-center shadow-melon">
                     <div className="grid grid-cols-2 gap-6 text-center">
                       {[
                         { value: "100+", label: "Happy Clients" },
@@ -170,7 +170,7 @@ const AboutPage = () => {
                         { value: "5+", label: "Years Experience" },
                       ].map((stat, i) => (
                         <div key={i} className="p-4">
-                          <div className="font-serif text-3xl font-bold text-primary">{stat.value}</div>
+                          <div className="font-serif text-3xl font-bold text-melon">{stat.value}</div>
                           <div className="text-sm text-muted-foreground mt-1">{stat.label}</div>
                         </div>
                       ))}

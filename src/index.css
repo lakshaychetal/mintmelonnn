@@ -214,11 +214,14 @@
     
     animation: border-shine 4s infinite linear;
     pointer-events: none;
+    background-repeat: no-repeat;
   }
 
   @keyframes border-shine {
     0% { background-position: 200% 0; }
+    /* Shine passes across */
     40% { background-position: -200% 0; }
+    /* Stay hidden for the rest of the duration */
     100% { background-position: -200% 0; }
   }
   .button-shine {

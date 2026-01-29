@@ -282,7 +282,11 @@ const ContactPage = () => {
                     Not sure where to start? Book a 30-minute call with our experts 
                     to discuss your needs and explore solutions.
                   </p>
-                  <Button variant="secondary" className="bg-background text-primary hover:bg-background/90 font-medium px-6">
+                  <Button 
+                    variant="secondary" 
+                    className="bg-background text-primary hover:bg-background/90 font-medium px-6"
+                    onClick={() => document.getElementById("name")?.focus()}
+                  >
                     Book Now
                   </Button>
                 </div>
