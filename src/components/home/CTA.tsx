@@ -14,7 +14,7 @@ const CTA = () => {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="bg-card rounded-[3rem] p-12 lg:p-20 border shadow-2xl"
+          className="bg-card rounded-[3rem] p-12 lg:p-20 border shadow-melon"
         >
           <div className="grid lg:grid-cols-5 items-center gap-12">
             <div className="lg:col-span-3 text-center lg:text-left">

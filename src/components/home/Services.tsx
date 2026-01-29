@@ -53,7 +53,7 @@ const Services = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="group relative bg-card rounded-3xl p-10 border border-border hover:border-primary/30 transition-all duration-500 hover:shadow-2xl"
+              className="group relative bg-card rounded-3xl p-10 border border-border hover:border-primary/30 transition-all duration-500 hover:shadow-melon"
             >
               <div className={`w-16 h-16 rounded-2xl flex items-center justify-center mb-8 ${service.color === "melon" ? "bg-melon-light text-melon" : "bg-secondary text-primary"}`}>
                 <service.icon className="w-8 h-8" />
