@@ -18,9 +18,9 @@ const Footer = () => {
           <div>
             <h4 className="font-serif font-bold text-xl mb-8">Quick Links</h4>
             <ul className="space-y-4">
-              {["Home", "About", "Services", "Contact"].map((link) => (
+              {["Home", "About", "Services", "Case Studies", "Contact"].map((link) => (
                 <li key={link}>
-                  <Link to={link === "Home" ? "/" : `/${link.toLowerCase()}`} className="text-background/60 hover:text-melon transition-colors text-base font-medium">
+                  <Link to={link === "Home" ? "/" : link === "Case Studies" ? "/case-studies" : `/${link.toLowerCase()}`} className="text-background/60 hover:text-melon transition-colors text-base font-medium">
                     {link}
                   </Link>
                 </li>

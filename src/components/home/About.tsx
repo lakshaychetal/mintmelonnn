@@ -12,28 +12,28 @@ const reasons = [
 
 const About = () => {
   return (
-    <section className="py-32 bg-secondary/30">
+    <section className="py-24 bg-secondary/30">
       <div className="max-w-[1440px] mx-auto px-8 lg:px-16">
-        <div className="grid lg:grid-cols-2 gap-24 items-center">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
           <motion.div
             initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             className="relative"
           >
-            <div className="relative aspect-square max-w-lg mx-auto">
-              <div className="absolute inset-0 bg-gradient-mint rounded-[2.5rem] transform rotate-3 opacity-20" />
-              <div className="absolute inset-4 bg-gradient-melon rounded-[2.5rem] transform -rotate-2 opacity-15" />
-              <div className="relative h-full bg-card rounded-[2.5rem] border border-border overflow-hidden shadow-xl">
+            <div className="relative aspect-square max-w-md mx-auto">
+              <div className="absolute inset-0 bg-gradient-mint rounded-[2rem] transform rotate-3 opacity-20" />
+              <div className="absolute inset-4 bg-gradient-melon rounded-[2rem] transform -rotate-2 opacity-15" />
+              <div className="relative h-full bg-card rounded-[2rem] border border-border overflow-hidden shadow-xl">
                 <div className="absolute inset-0 bg-gradient-to-br from-mint-light via-background to-melon-light" />
-                <div className="relative h-full flex items-center justify-center p-12">
+                <div className="relative h-full flex items-center justify-center p-10">
                   <div className="text-center">
                     <img 
                       src="/favicon.png" 
                       alt="MintMelon" 
-                      className="w-28 h-28 mx-auto mb-8 rounded-3xl shadow-mint object-cover"
+                      className="w-24 h-24 mx-auto mb-6 rounded-3xl shadow-mint object-cover"
                     />
-                    <h3 className="font-serif text-3xl font-bold mb-3">
+                    <h3 className="font-serif text-2xl font-bold mb-2">
                       <span className="text-primary">Mint</span>
                       <span className="text-melon">Melon</span>
                     </h3>
@@ -46,10 +46,10 @@ const About = () => {
                 initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
-                className="!absolute -bottom-8 -right-8 bg-card rounded-3xl p-8 shadow-2xl animated-border-card"
+                className="!absolute -bottom-6 -right-6 bg-card rounded-2xl p-6 shadow-2xl animated-border-card"
               >
-                <div className="font-serif text-4xl font-bold bg-gradient-to-r from-mint to-melon bg-clip-text text-transparent">5+</div>
-                <div className="text-sm font-semibold text-muted-foreground uppercase tracking-wider">Years of Excellence</div>
+                <div className="font-serif text-3xl font-bold bg-gradient-to-r from-mint to-melon bg-clip-text text-transparent">5+</div>
+                <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Years of Excellence</div>
               </motion.div>
             </div>
           </motion.div>
@@ -60,10 +60,10 @@ const About = () => {
             viewport={{ once: true }}
           >
             <span className="text-primary font-bold text-xs uppercase tracking-[0.2em]">About Us</span>
-            <h2 className="font-serif text-3xl md:text-5xl font-bold mt-5 mb-8 tracking-tight">
+            <h2 className="font-serif text-3xl md:text-4xl font-bold mt-4 mb-6 tracking-tight">
               Your Partner in <span className="text-gradient-mint">Business Excellence</span>
             </h2>
-            <div className="space-y-6 mb-10 text-lg leading-relaxed text-muted-foreground">
+            <div className="space-y-4 mb-8 text-base leading-relaxed text-muted-foreground">
               <p>MintMelon Business Consulting LLP is a dynamic consulting firm dedicated to helping 
               businesses thrive in today's competitive landscape. We combine strategic expertise 
               with innovative solutions to deliver transformative results.</p>
@@ -71,10 +71,10 @@ const About = () => {
               our team brings the expertise and passion needed to drive meaningful growth.</p>
             </div>
 
-            <ul className="space-y-5 mb-12">
+            <ul className="space-y-4 mb-10">
               {reasons.map((reason, i) => (
-                <li key={i} className="flex items-center gap-4 text-lg">
-                  <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0" />
+                <li key={i} className="flex items-center gap-3 text-base">
+                  <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0" />
                   <span className="text-foreground font-medium">{reason}</span>
                 </li>
               ))}
@@ -83,7 +83,7 @@ const About = () => {
             <Button 
               asChild 
               size="lg" 
-              className="bg-gradient-mint button-shine text-primary-foreground shadow-lg shadow-mint/20 hover:shadow-xl hover:shadow-mint/40 hover:-translate-y-1 transition-all duration-300 px-10 h-14 text-base"
+              className="bg-gradient-mint button-shine text-primary-foreground shadow-lg shadow-mint/20 hover:shadow-xl hover:shadow-mint/40 hover:-translate-y-1 transition-all duration-300 px-8 h-12 text-sm"
             >
               <Link to="/about">Learn More About Us</Link>
             </Button>
