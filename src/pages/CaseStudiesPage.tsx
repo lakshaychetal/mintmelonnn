@@ -14,6 +14,33 @@ const caseStudies = [
     approach: "We prepared a detailed business plan with financial projections, supported initial team formation, conducted structured corporate training, and provided ongoing strategic consulting including MIS setup, inventory control, and capital allocation guidance.",
     deliverables: ["Business Plan", "Financial Projections", "Market Analysis", "Training Framework", "MIS Setup"],
     outcome: "Within nine months of operations, Evolt Mobility became the second-best Tata Authorized Service Centre in Kerala based on service load and performance metrics."
+  },
+  {
+    company: "SectorQube",
+    industry: "Smart Appliances | Kerala",
+    snapshot: "SectorQube is a startup incubated at Kerala Startup Mission and Maker Village, Kerala, developing smart automated roti makers for household and industrial use. MintMelon partnered with SectorQube during the early stages of product development when the company was operating in bootstrapped mode.",
+    challenge: "The company required clarity on product-market fit, pricing strategy, and financial feasibility to confidently approach potential investors with limited development capital.",
+    approach: "Over a six-month engagement, we analysed the product features, market size, and competitive landscape, developed a pricing strategy, created a comprehensive financial plan, and prepared a high-level project roadmap to support investor pitching. Post prototype development, we further assisted with financial and project planning for subsequent funding rounds.",
+    deliverables: ["Business Plan", "Financial Model", "Pricing Strategy", "Project Roadmap", "Investor Pitch Deck"],
+    outcome: "With a structured plan in place, SectorQube successfully raised ₹1.8 Cr from a Mumbai-based angel investor and continues to engage with MintMelon on a need basis for future funding rounds."
+  },
+  {
+    company: "OHome",
+    industry: "AgriTech | Kerala",
+    snapshot: "OHome is a startup recognized by the Government of India and Kerala Startup Mission, working towards improving access to organic farm inputs and produce in Kerala. The company is backed by the founders of NTL Fertilizers, who have been manufacturing organic fertilizers since 2011.",
+    challenge: "Despite having an existing mobile app and website, OHome needed to strengthen its customer acquisition and retention strategy while preparing for expansion into food processing and allied businesses.",
+    approach: "We evaluated the existing digital platforms, identified key improvement areas for customer growth, and prepared a detailed business plan, financial plan, pitch deck, and project report to support the company’s expansion and funding requirements.",
+    deliverables: ["Business Plan", "Financial Plan", "Investor Pitch Deck", "Project Report", "Growth Strategy"],
+    outcome: "The project report enabled OHome to acquire leased land from KSIDC, and the company is currently positioned to raise investments for launching its food processing operations."
+  },
+  {
+    company: "Zappyhire",
+    industry: "HR Technology | India",
+    snapshot: "Zappyhire is an automated recruitment solution led by experts in technology. MintMelon associated with the company at a very early stage when it was bootstrapping with a single employee.",
+    challenge: "The company required a structured financial plan and compelling investor pitch to raise early-stage funding and scale its operations in a competitive HR technology market.",
+    approach: "We developed a comprehensive financial plan and investor pitch deck, supporting the founders through the angel funding process and enabling a clear growth roadmap.",
+    deliverables: ["Financial Plan", "Investor Pitch Deck", "Growth Roadmap"],
+    outcome: "Zappyhire successfully raised angel funding, scaled its team to over 20 employees, and today serves large institutional clients across multiple sectors."
   }
 ];
 
