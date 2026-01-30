@@ -1,32 +1,71 @@
+import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Quote } from "lucide-react";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  type CarouselApi,
+} from "@/components/ui/carousel";
 
 const testimonials = [
   {
-    quote: "MintMelon transformed our startup's operations. Their strategic insights helped us scale efficiently and secure our Series A funding.",
-    author: "Priya Sharma",
-    role: "Founder, TechStart Solutions",
-    avatar: "PS",
+    company: "Clevergene’s",
+    quote: "The financial model prepared by MintMelon was extensive, easy to understand, and dynamic. It significantly supported our business planning, fundraising efforts, and investor interactions.",
+    author: "Tony Jose",
+    role: "CEO",
+    avatar: "TJ",
   },
   {
-    quote: "The leadership training programs were exceptional. Our management team is now more aligned and effective than ever before.",
-    author: "Rajesh Kumar",
-    role: "CEO, Innovate Corp",
-    avatar: "RK",
+    company: "Hire and Care",
+    quote: "The financial plan was comprehensive yet simple to adapt to our requirements. The pitch deck helped us confidently present to potential investors, and the team was always there when we needed support.",
+    author: "Sabrish Paniker",
+    role: "Co-Founder & CEO",
+    avatar: "SP",
   },
   {
-    quote: "Their digital marketing expertise doubled our online presence in just 6 months. Highly recommended for any growing business.",
-    author: "Anita Desai",
-    role: "Marketing Director, RetailMax",
-    avatar: "AD",
+    company: "Icubo Designs Pvt. Ltd.",
+    quote: "MintMelon created a detailed financial strategy that helped us understand our company’s valuation and funding approach. Their team went above and beyond to ensure a smooth and positive experience.",
+    author: "Sales Team",
+    role: "",
+    avatar: "ST",
+  },
+  {
+    company: "ZappyHire",
+    quote: "MintMelon played a vital role in our fundraising journey. The financial plan and deck were extensive, easy to modify, and effective for pitching to KSUM and potential investors.",
+    author: "Jyothis KS",
+    role: "Co-Founder",
+    avatar: "JK",
+  },
+  {
+    company: "Orisys India",
+    quote: "The pitch deck prepared by MintMelon was crisp and impactful, helping us position our product effectively. Their market research supported our growth, and today we are an OEM certified by the Quality Council of India.",
+    author: "Arun Raj R",
+    role: "CEO",
+    avatar: "AR",
   },
 ];
 
 const Testimonials = () => {
+  const [api, setApi] = useState<CarouselApi>();
+  const [isHovered, setIsHovered] = useState(false);
+
+  useEffect(() => {
+    if (!api || isHovered) {
+      return;
+    }
+
+    const interval = setInterval(() => {
+      api.scrollNext();
+    }, 4000);
+
+    return () => clearInterval(interval);
+  }, [api, isHovered]);
+
   return (
     <section className="py-32 bg-background">
       {/* 1440px Grid Alignment */}
-      <div className="max-w-[1440px] mx-auto px-8 lg:px-16">
+      <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
         
         {/* Header - Consistent with Services spacing */}
         <motion.div
@@ -45,47 +84,64 @@ const Testimonials = () => {
           </p>
         </motion.div>
 
-        {/* Testimonials Grid - Gap-10 for airy spacing */}
-        <div className="grid md:grid-cols-3 gap-10">
-          {testimonials.map((testimonial, index) => (
-            <motion.div
-              key={testimonial.author}
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              /* Updated Card Styling: rounded-3xl, p-10, and smooth hover shadow/border */
-              className="group relative bg-card rounded-3xl p-10 border border-border hover:border-melon/50 transition-all duration-500 hover:shadow-melon"
-            >
-              {/* Quote icon - Matched with Services icon size/style */}
-              <div className="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center mb-8 group-hover:bg-melon-light transition-colors duration-500">
-                <Quote className="w-7 h-7 text-primary group-hover:text-melon transition-colors duration-500" />
-              </div>
+        {/* Testimonials Carousel */}
+        <Carousel
+          opts={{
+            align: "start",
+            loop: true,
+          }}
+          setApi={setApi}
+          onMouseEnter={() => setIsHovered(true)}
+          onMouseLeave={() => setIsHovered(false)}
+          className="w-full"
+        >
+          <CarouselContent className="-ml-4 md:-ml-8">
+            {testimonials.map((testimonial, index) => (
+              <CarouselItem key={index} className="pl-4 md:pl-8 md:basis-1/2 lg:basis-1/3">
+                <div
+                  /* Updated Card Styling: rounded-3xl, p-10, and smooth hover shadow/border */
+                  className="group relative bg-card rounded-3xl p-8 border border-border hover:border-melon/50 transition-all duration-500 hover:shadow-melon h-full flex flex-col"
+                >
+                   {/* Company Name Badge */}
+                   <div className="mb-4">
+                      <span className="inline-block px-3 py-1 rounded-full bg-secondary text-primary font-semibold text-xs uppercase tracking-wide group-hover:bg-melon-light group-hover:text-melon-dark transition-colors duration-300">
+                        {testimonial.company}
+                      </span>
+                   </div>
 
-              {/* Quote text - Kept standard size as per request */}
-              <p className="text-foreground text-sm md:text-base leading-relaxed mb-8 italic">
-                "{testimonial.quote}"
-              </p>
+                  {/* Quote icon */}
+                  <div className="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center mb-6 group-hover:bg-melon-light transition-colors duration-500">
+                    <Quote className="w-5 h-5 text-primary group-hover:text-melon transition-colors duration-500" />
+                  </div>
 
-              {/* Author Info */}
-              <div className="flex items-center gap-4 mt-auto">
-                <div className="relative w-12 h-12 rounded-full overflow-hidden shadow-md">
-                  <div className="absolute inset-0 bg-gradient-mint transition-opacity duration-500 opacity-100 group-hover:opacity-0" />
-                  <div className="absolute inset-0 bg-gradient-melon transition-opacity duration-500 opacity-0 group-hover:opacity-100" />
-                  <div className="relative z-10 w-full h-full flex items-center justify-center">
-                    <span className="text-primary-foreground font-bold text-sm">
-                      {testimonial.avatar}
-                    </span>
+                  {/* Quote text */}
+                  <p className="text-foreground text-sm leading-relaxed mb-8 italic flex-grow">
+                    "{testimonial.quote}"
+                  </p>
+
+                  {/* Author Info */}
+                  <div className="flex items-center gap-4 mt-auto">
+                    <div className="relative w-10 h-10 rounded-full overflow-hidden shadow-md flex-shrink-0">
+                      <div className="absolute inset-0 bg-gradient-mint transition-opacity duration-500 opacity-100 group-hover:opacity-0" />
+                      <div className="absolute inset-0 bg-gradient-melon transition-opacity duration-500 opacity-0 group-hover:opacity-100" />
+                      <div className="relative z-10 w-full h-full flex items-center justify-center">
+                        <span className="text-primary-foreground font-bold text-xs">
+                          {testimonial.avatar}
+                        </span>
+                      </div>
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-foreground text-sm group-hover:text-melon transition-colors duration-300">
+                        {testimonial.author}
+                      </h4>
+                      <p className="text-muted-foreground text-xs">{testimonial.role}</p>
+                    </div>
                   </div>
                 </div>
-                <div>
-                  <div className="font-bold text-foreground text-sm md:text-base">{testimonial.author}</div>
-                  <div className="text-xs md:text-sm text-muted-foreground">{testimonial.role}</div>
-                </div>
-              </div>
-            </motion.div>
-          ))}
-        </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+        </Carousel>
       </div>
     </section>
   );

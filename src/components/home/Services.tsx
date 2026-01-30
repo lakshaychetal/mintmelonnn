@@ -29,7 +29,7 @@ const services = [
 const Services = () => {
   return (
     <section className="py-32 bg-background">
-      <div className="max-w-[1440px] mx-auto px-8 lg:px-16">
+      <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

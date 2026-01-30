@@ -89,7 +89,7 @@ const ContactPage = () => {
 
         {/* Contact Form & Info */}
         <section className="py-20">
-          <div className="max-w-[1440px] mx-auto px-8 lg:px-16">
+          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
             <div className="flex flex-col gap-16">
               
               {/* Row 1: Form & Quick Contact Details */}

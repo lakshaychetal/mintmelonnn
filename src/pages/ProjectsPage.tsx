@@ -66,7 +66,7 @@ const ProjectsPage = () => {
         {/* Hero Section */}
         <section className="pt-32 pb-20 bg-gradient-subtle relative overflow-hidden">
           <div className="absolute top-20 right-0 w-[400px] h-[400px] bg-mint-light rounded-full blur-3xl opacity-40" />
-          <div className="max-w-[1440px] mx-auto px-8 lg:px-16 relative z-10">
+          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 relative z-10">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -87,7 +87,7 @@ const ProjectsPage = () => {
         {/* Projects Sections */}
         <section className="py-20 space-y-32">
           {projectCategories.map((category, catIndex) => (
-            <div key={catIndex} className="max-w-[1440px] mx-auto px-8 lg:px-16">
+            <div key={catIndex} className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
               <motion.div 
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}

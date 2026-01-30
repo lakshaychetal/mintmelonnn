@@ -59,7 +59,7 @@ const ServicesPage = () => {
         {/* Hero Section */}
         <section className="pt-32 pb-20 bg-gradient-subtle relative overflow-hidden">
           <div className="absolute top-20 left-0 w-[400px] h-[400px] bg-melon-light rounded-full blur-3xl opacity-40" />
-          <div className="max-w-[1440px] mx-auto px-8 lg:px-16 relative z-10">
+          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 relative z-10">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -85,7 +85,7 @@ const ServicesPage = () => {
             id={service.id}
             className={`py-20 ${index % 2 === 1 ? "bg-secondary/20" : ""}`}
           >
-            <div className="max-w-[1440px] mx-auto px-8 lg:px-16">
+            <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
               <div className={`grid lg:grid-cols-2 gap-16 items-center ${index % 2 === 1 ? "lg:flex-row-reverse" : ""}`}>
                 {/* Content */}
                 <motion.div
@@ -155,7 +155,7 @@ const ServicesPage = () => {
                   initial={{ opacity: 0, x: index % 2 === 0 ? 30 : -30 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
-                  className={`relative ${index % 2 === 1 ? "lg:order-1" : ""}`}
+                  className={`hidden lg:block relative ${index % 2 === 1 ? "lg:order-1" : ""}`}
                 >
                   <div className="aspect-square max-w-md mx-auto relative">
                     <div className={`absolute inset-0 rounded-3xl transform rotate-3 opacity-20 ${

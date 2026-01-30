@@ -4,7 +4,7 @@ import { Mail, Phone, MapPin, Linkedin, Twitter, Instagram } from "lucide-react"
 const Footer = () => {
   return (
     <footer className="bg-foreground text-background border-t border-background/5">
-      <div className="max-w-[1440px] mx-auto px-8 lg:px-16 py-24">
+      <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 py-24">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16">
           <div className="space-y-8">
             <Link to="/" className="flex items-center gap-2">
@@ -58,8 +58,12 @@ const Footer = () => {
               </li>
             </ul>
             <div className="flex gap-4 mt-10">
-              {[Linkedin, Twitter, Instagram].map((Icon, i) => (
-                <a key={i} href="#" className="w-11 h-11 rounded-xl bg-background/5 border border-background/10 flex items-center justify-center hover:bg-melon transition-all group">
+              {[
+                { Icon: Linkedin, href: "https://www.linkedin.com/company/mintmelon" },
+                { Icon: Twitter, href: "#" },
+                { Icon: Instagram, href: "#" }
+              ].map(({ Icon, href }, i) => (
+                <a key={i} href={href} target="_blank" rel="noopener noreferrer" className="w-11 h-11 rounded-xl bg-background/5 border border-background/10 flex items-center justify-center hover:bg-melon transition-all group">
                   <Icon className="w-5 h-5 group-hover:scale-110 transition-transform" />
                 </a>
               ))}

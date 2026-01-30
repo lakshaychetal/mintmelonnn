@@ -19,7 +19,7 @@ const Header = () => {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 glass border-b border-foreground/5">
-      <div className="max-w-[1440px] mx-auto px-8 lg:px-16">
+      <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
         <div className="flex items-center justify-between h-20">
           <Link to="/" className="flex items-center gap-2">
             <img src="/final.png" alt="MintMelon Logo" className="h-12 w-auto object-contain" />

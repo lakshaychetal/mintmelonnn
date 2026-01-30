@@ -10,7 +10,7 @@ const Hero = () => {
       <div className="absolute top-20 right-0 w-[600px] h-[600px] bg-mint-light rounded-full blur-3xl opacity-50" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-melon-light rounded-full blur-3xl opacity-40" />
       
-      <div className="max-w-[1440px] mx-auto px-8 lg:px-16 relative z-10 w-full">
+      <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 relative z-10 w-full">
         <div className="max-w-4xl mx-auto text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -75,16 +75,16 @@ const Hero = () => {
           <motion.div
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
-            className="grid grid-cols-1 md:grid-cols-3 gap-12 mt-32 max-w-3xl mx-auto"
+            className="grid grid-cols-3 gap-3 md:gap-12 mt-16 md:mt-32 max-w-3xl mx-auto"
           >
             {[
               { value: "100+", label: "Clients Served" },
               { value: "500+", label: "Training Sessions" },
               { value: "95%", label: "Client Satisfaction" },
             ].map((stat, i) => (
-              <div key={i} className="text-center p-6 rounded-2xl animated-border-card bg-card/50">
-                <div className="font-serif text-4xl font-bold bg-gradient-to-r from-mint to-melon bg-clip-text text-transparent">{stat.value}</div>
-                <div className="text-sm font-medium text-muted-foreground mt-2 uppercase tracking-wide">{stat.label}</div>
+              <div key={i} className="text-center p-3 md:p-6 rounded-2xl animated-border-card bg-card/50 flex flex-col justify-center">
+                <div className="font-serif text-xl md:text-4xl font-bold bg-gradient-to-r from-mint to-melon bg-clip-text text-transparent">{stat.value}</div>
+                <div className="text-[10px] md:text-sm font-medium text-muted-foreground mt-1 md:mt-2 uppercase tracking-wide leading-tight">{stat.label}</div>
               </div>
             ))}
           </motion.div>

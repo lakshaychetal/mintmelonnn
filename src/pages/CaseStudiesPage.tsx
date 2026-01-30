@@ -52,7 +52,7 @@ const CaseStudiesPage = () => {
         {/* Hero Section */}
         <section className="pt-32 pb-20 bg-gradient-subtle relative overflow-hidden">
           <div className="absolute top-20 right-0 w-[400px] h-[400px] bg-mint-light rounded-full blur-3xl opacity-40" />
-          <div className="max-w-[1440px] mx-auto px-8 lg:px-16 relative z-10">
+          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 relative z-10">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -73,7 +73,7 @@ const CaseStudiesPage = () => {
 
         {/* Case Studies List */}
         <section className="py-20">
-          <div className="max-w-[1440px] mx-auto px-8 lg:px-16 space-y-20">
+          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 space-y-20">
             {caseStudies.map((study, index) => (
               <motion.div 
                 key={index}
