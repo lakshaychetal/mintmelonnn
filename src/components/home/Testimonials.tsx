@@ -100,7 +100,7 @@ const Testimonials = () => {
               <CarouselItem key={index} className="pl-4 md:pl-8 md:basis-1/2 lg:basis-1/3">
                 <div
                   /* Updated Card Styling: rounded-3xl, p-10, and smooth hover shadow/border */
-                  className="group relative bg-card rounded-3xl p-8 border border-border hover:border-melon/50 transition-all duration-500 hover:shadow-melon h-full flex flex-col"
+                  className="group relative bg-card rounded-3xl p-6 md:p-8 border border-border hover:border-melon/50 transition-all duration-500 hover:shadow-melon h-full flex flex-col"
                 >
                    {/* Company Name Badge */}
                    <div className="mb-4">
@@ -115,7 +115,7 @@ const Testimonials = () => {
                   </div>
 
                   {/* Quote text */}
-                  <p className="text-foreground text-sm leading-relaxed mb-8 italic flex-grow">
+                  <p className="text-foreground text-sm leading-relaxed mb-6 md:mb-8 italic flex-grow">
                     "{testimonial.quote}"
                   </p>
 

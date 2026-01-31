@@ -54,9 +54,19 @@ const Header = () => {
             </Button>
           </div>
 
-          <button className="md:hidden p-2 -mr-2" onClick={() => setIsOpen(!isOpen)}>
-            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+          <div className="flex md:hidden items-center gap-4">
+            <Button
+              asChild
+              size="sm"
+              className="bg-gradient-mint shadow-md px-3 h-9 text-xs"
+            >
+              <Link to="/contact">Book Now</Link>
+            </Button>
+
+            <button className="p-2 -mr-2" onClick={() => setIsOpen(!isOpen)}>
+              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </div>
       </div>
 
