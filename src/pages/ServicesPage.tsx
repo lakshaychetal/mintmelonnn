@@ -57,7 +57,7 @@ const ServicesPage = () => {
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="pt-32 pb-20 bg-gradient-subtle relative overflow-hidden">
+        <section className="pt-24 pb-12 md:pt-32 md:pb-20 bg-gradient-subtle relative overflow-hidden">
           <div className="absolute top-20 left-0 w-[400px] h-[400px] bg-melon-light rounded-full blur-3xl opacity-40" />
           <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 relative z-10">
             <motion.div
@@ -66,11 +66,11 @@ const ServicesPage = () => {
               transition={{ duration: 0.6 }}
               className="max-w-3xl mx-auto text-center"
             >
-              <span className="text-primary font-medium text-sm uppercase tracking-wider">Our Services</span>
-              <h1 className="font-serif text-4xl md:text-5xl font-bold mt-4 mb-6">
+              <span className="text-primary font-medium text-xs md:text-sm uppercase tracking-wider">Our Services</span>
+              <h1 className="font-serif text-[28px] leading-tight md:text-5xl font-bold mt-4 mb-6">
                 Comprehensive Solutions for <span className="text-gradient-mint">Your Success</span>
               </h1>
-              <p className="text-lg text-muted-foreground">
+              <p className="text-sm md:text-lg text-muted-foreground">
                 Three powerful domains of expertise designed to empower your business, 
                 develop your leaders, and amplify your brand.
               </p>
@@ -100,20 +100,20 @@ const ServicesPage = () => {
                     <service.icon className="w-7 h-7 text-primary-foreground" />
                   </div>
                   
-                  <h2 className="font-serif text-3xl md:text-4xl font-bold mb-3">{service.title}</h2>
-                  <p className="text-lg text-melon font-medium mb-4">{service.tagline}</p>
-                  <p className="text-muted-foreground leading-relaxed mb-8">{service.description}</p>
+                  <h2 className="font-serif text-2xl md:text-4xl font-bold mb-3">{service.title}</h2>
+                  <p className="text-base md:text-lg text-melon font-medium mb-4">{service.tagline}</p>
+                  <p className="text-muted-foreground text-sm md:text-base leading-relaxed mb-8">{service.description}</p>
 
                   {/* Features */}
-                  <div className="space-y-6 mb-8">
+                  <div className="space-y-4 md:space-y-6 mb-8">
                     {service.features.map((feature) => (
-                      <div key={feature.title} className="flex gap-4">
-                        <div className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center flex-shrink-0">
-                          <feature.icon className={`w-5 h-5 ${service.color === 'melon' ? 'text-melon' : 'text-primary'}`} />
+                      <div key={feature.title} className="flex gap-3 md:gap-4">
+                        <div className="w-8 h-8 md:w-10 md:h-10 rounded-lg bg-secondary flex items-center justify-center flex-shrink-0">
+                          <feature.icon className={`w-4 h-4 md:w-5 md:h-5 ${service.color === 'melon' ? 'text-melon' : 'text-primary'}`} />
                         </div>
                         <div>
-                          <h4 className="font-semibold mb-1">{feature.title}</h4>
-                          <p className="text-muted-foreground text-sm">{feature.desc}</p>
+                          <h4 className="font-semibold text-sm md:text-base mb-1">{feature.title}</h4>
+                          <p className="text-muted-foreground text-xs md:text-sm">{feature.desc}</p>
                         </div>
                       </div>
                     ))}
@@ -121,12 +121,12 @@ const ServicesPage = () => {
 
                   {/* Industries */}
                   <div className="mb-8">
-                    <p className="text-sm font-medium mb-3">Industries we serve:</p>
+                    <p className="text-xs md:text-sm font-medium mb-3">Industries we serve:</p>
                     <div className="flex flex-wrap gap-2">
                       {service.industries.map((industry) => (
                         <span
                           key={industry}
-                          className={`px-3 py-1 rounded-full text-sm ${
+                          className={`px-3 py-1 rounded-full text-xs md:text-sm ${
                             service.color === "melon" 
                               ? "bg-melon-light text-melon-dark" 
                               : "bg-secondary text-secondary-foreground"
@@ -140,7 +140,7 @@ const ServicesPage = () => {
 
                   <Button 
                     asChild 
-                    className={`h-12 px-8 button-shine text-primary-foreground shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ${
+                    className={`h-10 px-6 md:h-12 md:px-8 button-shine text-primary-foreground shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ${
                       service.color === "melon"
                         ? "bg-gradient-melon shadow-melon/20 hover:shadow-melon/40"
                         : "bg-gradient-mint shadow-mint/20 hover:shadow-mint/40"
