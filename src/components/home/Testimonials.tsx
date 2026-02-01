@@ -63,7 +63,7 @@ const Testimonials = () => {
   }, [api, isHovered]);
 
   return (
-    <section className="py-32 bg-background">
+    <section className="py-32 bg-background overflow-hidden">
       {/* 1440px Grid Alignment */}
       <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
         
@@ -73,13 +73,13 @@ const Testimonials = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center max-w-2xl mx-auto mb-16"
+          className="text-left md:text-center max-w-2xl md:mx-auto mb-10 md:mb-16"
         >
-          <span className="text-primary font-bold text-xs uppercase tracking-[0.2em]">Testimonials</span>
-          <h2 className="font-serif text-3xl md:text-4xl font-bold mt-4 mb-4 tracking-tight">
+          <span className="text-primary font-bold text-[10px] md:text-xs uppercase tracking-[0.2em]">Testimonials</span>
+          <h2 className="font-serif text-2xl md:text-4xl font-bold mt-3 mb-4 tracking-tight">
             What Our Clients Say
           </h2>
-          <p className="text-muted-foreground text-sm md:text-base">
+          <p className="text-muted-foreground text-xs md:text-base">
             Don't just take our word for it. Here's what our partners have to say about working with us.
           </p>
         </motion.div>
@@ -104,37 +104,37 @@ const Testimonials = () => {
                 >
                    {/* Company Name Badge */}
                    <div className="mb-4">
-                      <span className="inline-block px-3 py-1 rounded-full bg-secondary text-primary font-semibold text-xs uppercase tracking-wide group-hover:bg-melon-light group-hover:text-melon-dark transition-colors duration-300">
+                      <span className="inline-block px-3 py-1 rounded-full bg-secondary text-primary font-semibold text-[10px] md:text-xs uppercase tracking-wide group-hover:bg-melon-light group-hover:text-melon-dark transition-colors duration-300">
                         {testimonial.company}
                       </span>
                    </div>
 
                   {/* Quote icon */}
-                  <div className="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center mb-6 group-hover:bg-melon-light transition-colors duration-500">
-                    <Quote className="w-5 h-5 text-primary group-hover:text-melon transition-colors duration-500" />
+                  <div className="w-8 h-8 md:w-10 md:h-10 rounded-xl bg-secondary flex items-center justify-center mb-4 md:mb-6 group-hover:bg-melon-light transition-colors duration-500">
+                    <Quote className="w-4 h-4 md:w-5 md:h-5 text-primary group-hover:text-melon transition-colors duration-500" />
                   </div>
 
                   {/* Quote text */}
-                  <p className="text-foreground text-sm leading-relaxed mb-6 md:mb-8 italic flex-grow">
+                  <p className="text-foreground text-xs md:text-sm leading-relaxed mb-6 md:mb-8 italic flex-grow">
                     "{testimonial.quote}"
                   </p>
 
                   {/* Author Info */}
-                  <div className="flex items-center gap-4 mt-auto">
-                    <div className="relative w-10 h-10 rounded-full overflow-hidden shadow-md flex-shrink-0">
+                  <div className="flex items-center gap-3 md:gap-4 mt-auto">
+                    <div className="relative w-8 h-8 md:w-10 md:h-10 rounded-full overflow-hidden shadow-md flex-shrink-0">
                       <div className="absolute inset-0 bg-gradient-mint transition-opacity duration-500 opacity-100 group-hover:opacity-0" />
                       <div className="absolute inset-0 bg-gradient-melon transition-opacity duration-500 opacity-0 group-hover:opacity-100" />
                       <div className="relative z-10 w-full h-full flex items-center justify-center">
-                        <span className="text-primary-foreground font-bold text-xs">
+                        <span className="text-primary-foreground font-bold text-[10px] md:text-xs">
                           {testimonial.avatar}
                         </span>
                       </div>
                     </div>
                     <div>
-                      <h4 className="font-bold text-foreground text-sm group-hover:text-melon transition-colors duration-300">
+                      <h4 className="font-bold text-foreground text-xs md:text-sm group-hover:text-melon transition-colors duration-300">
                         {testimonial.author}
                       </h4>
-                      <p className="text-muted-foreground text-xs">{testimonial.role}</p>
+                      <p className="text-muted-foreground text-[10px] md:text-xs">{testimonial.role}</p>
                     </div>
                   </div>
                 </div>

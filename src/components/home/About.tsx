@@ -15,7 +15,7 @@ const About = () => {
   const [isExpanded, setIsExpanded] = useState(false);
 
   return (
-    <section className="py-16 md:py-24 bg-secondary/30">
+    <section className="py-16 md:py-24 bg-secondary/30 overflow-hidden">
       <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
         <div className="flex flex-col lg:grid lg:grid-cols-2 gap-10 md:gap-16 items-center">
           <motion.div
@@ -51,7 +51,7 @@ const About = () => {
                 viewport={{ once: true }}
                 className="!absolute -bottom-4 -right-4 md:-bottom-6 md:-right-6 bg-card rounded-2xl p-4 md:p-6 shadow-2xl animated-border-card scale-90 md:scale-100"
               >
-                <div className="font-serif text-2xl md:text-3xl font-bold bg-gradient-to-r from-mint to-melon bg-clip-text text-transparent">5+</div>
+                <div className="font-serif text-xl md:text-3xl font-bold bg-gradient-to-r from-mint to-melon bg-clip-text text-transparent">5+</div>
                 <div className="text-[10px] md:text-xs font-semibold text-muted-foreground uppercase tracking-wider">Years of Excellence</div>
               </motion.div>
             </div>
@@ -63,11 +63,11 @@ const About = () => {
             viewport={{ once: true }}
             className="order-2 lg:order-2"
           >
-            <span className="text-primary font-bold text-xs uppercase tracking-[0.2em]">About Us</span>
-            <h2 className="font-serif text-2xl md:text-4xl font-bold mt-4 mb-4 md:mb-6 tracking-tight">
+            <span className="text-primary font-bold text-[10px] md:text-xs uppercase tracking-[0.2em]">About Us</span>
+            <h2 className="font-serif text-2xl md:text-4xl font-bold mt-3 mb-4 md:mb-6 tracking-tight">
               Your Partner in <span className="text-gradient-mint">Business Excellence</span>
             </h2>
-            <div className={`space-y-4 mb-6 md:mb-8 text-sm md:text-base leading-relaxed text-muted-foreground ${!isExpanded ? "line-clamp-4 md:line-clamp-none" : ""}`}>
+            <div className={`space-y-3 md:space-y-4 mb-5 md:mb-8 text-xs md:text-base leading-relaxed text-muted-foreground ${!isExpanded ? "line-clamp-4 md:line-clamp-none" : ""}`}>
               <p>MintMelon Business Consulting LLP is a dynamic consulting firm dedicated to helping 
               businesses thrive in today's competitive landscape. We combine strategic expertise 
               with innovative solutions to deliver transformative results.</p>
@@ -77,15 +77,15 @@ const About = () => {
             
              <button 
               onClick={() => setIsExpanded(!isExpanded)}
-              className="md:hidden text-primary font-semibold text-sm mb-6 underline underline-offset-4"
+              className="md:hidden text-primary font-semibold text-xs mb-5 underline underline-offset-4"
             >
               {isExpanded ? "Read Less" : "Read More"}
             </button>
 
-            <ul className="space-y-3 md:space-y-4 mb-8 md:mb-10">
+            <ul className="space-y-2 md:space-y-4 mb-6 md:mb-10">
               {reasons.map((reason, i) => (
-                <li key={i} className="flex items-center gap-3 text-sm md:text-base">
-                  <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0" />
+                <li key={i} className="flex items-center gap-3 text-xs md:text-base">
+                  <CheckCircle2 className="w-4 h-4 md:w-5 md:h-5 text-primary flex-shrink-0" />
                   <span className="text-foreground font-medium">{reason}</span>
                 </li>
               ))}

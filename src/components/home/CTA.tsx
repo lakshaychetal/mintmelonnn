@@ -14,7 +14,7 @@ const CTA = () => {
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
-          className="bg-card rounded-2xl md:rounded-[2.5rem] p-6 md:p-10 border border-melon/20 shadow-melon max-w-3xl mx-auto"
+          className="bg-card rounded-2xl md:rounded-[2.5rem] p-6 md:p-10 max-w-3xl mx-auto shadow-lg"
         >
           <div className="flex flex-col items-center text-center">
             <div className="inline-flex items-center gap-2 bg-mint-light/30 px-3 py-1 rounded-full mb-4 border border-mint/20">
