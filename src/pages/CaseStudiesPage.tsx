@@ -4,6 +4,8 @@ import Footer from "@/components/layout/Footer";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { Trophy, Zap, Target } from "lucide-react";
+import { useIsMobile } from "@/hooks/use-mobile";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const caseStudies = [
   {
@@ -45,6 +47,8 @@ const caseStudies = [
 ];
 
 const CaseStudiesPage = () => {
+  const isMobile = useIsMobile();
+
   return (
     <div className="min-h-screen">
       <Header />
@@ -72,8 +76,8 @@ const CaseStudiesPage = () => {
         </section>
 
         {/* Case Studies List */}
-        <section className="py-20">
-          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 space-y-20">
+        <section className="py-12 md:py-20">
+          <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 space-y-12 md:space-y-20">
             {caseStudies.map((study, index) => (
               <motion.div 
                 key={index}
@@ -84,79 +88,159 @@ const CaseStudiesPage = () => {
                 className="group"
               >
                 <Card className="overflow-hidden border-border/50 shadow-lg hover:shadow-xl transition-all duration-300 bg-card/50 backdrop-blur-sm">
-                   <div className="flex flex-col lg:flex-row">
-                      {/* Left Sidebar - Meta Info */}
-                      <div className="lg:w-1/3 bg-muted/30 p-8 lg:p-10 border-b lg:border-b-0 lg:border-r border-border/50 flex flex-col justify-between">
-                         <div>
-                           <div className="mb-6">
-                             <h2 className="text-2xl font-serif font-bold text-foreground mb-2">{study.company}</h2>
-                             <p className="text-primary font-medium">{study.industry}</p>
+                   {isMobile ? (
+                    <div className="flex flex-col">
+                        {/* Top Section - Meta Info */}
+                        <div className="bg-muted/30 p-6 md:p-8 border-b border-border/50">
+                           <div className="mb-4">
+                             <h2 className="text-xl md:text-2xl font-serif font-bold text-foreground mb-1.5">{study.company}</h2>
+                             <p className="text-primary font-medium text-sm">{study.industry}</p>
                            </div>
-                           
-                           <div className="mb-8">
-                             <h3 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground mb-3">Snapshot</h3>
-                             <p className="text-foreground/80 leading-relaxed text-sm">
+                          
+                           <div className="mb-6">
+                             <h3 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-2">Snapshot</h3>
+                             <p className="text-foreground/80 leading-relaxed text-xs md:text-sm">
                                {study.snapshot}
                              </p>
                            </div>
-                         </div>
-                         
-                         <div>
-                            <h3 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground mb-4">Key Deliverables</h3>
-                            <div className="flex flex-wrap gap-2">
-                              {study.deliverables.map((item, i) => (
-                                <Badge key={i} variant="secondary" className="px-3 py-1 font-medium">
-                                  {item}
-                                </Badge>
-                              ))}
-                            </div>
-                         </div>
-                      </div>
-
-                      {/* Right Content - Main Story */}
-                      <div className="lg:w-2/3 p-8 lg:p-10 space-y-8">
-                          {/* Challenge */}
-                          <div className="relative pl-6 border-l-2 border-melon/30">
-                            <div className="absolute -left-[9px] top-0 bg-background">
-                              <Target className="w-4 h-4 text-melon" />
-                            </div>
-                            <h3 className="text-lg font-bold text-foreground mb-2 flex items-center gap-2">
-                              The Challenge
-                            </h3>
-                            <p className="text-muted-foreground leading-relaxed">
-                              {study.challenge}
-                            </p>
-                          </div>
-
-                          {/* Approach */}
-                          <div className="relative pl-6 border-l-2 border-mint/30">
-                            <div className="absolute -left-[9px] top-0 bg-background">
-                              <Zap className="w-4 h-4 text-mint" />
-                            </div>
-                            <h3 className="text-lg font-bold text-foreground mb-2 flex items-center gap-2">
-                              Our Approach
-                            </h3>
-                            <p className="text-muted-foreground leading-relaxed">
-                              {study.approach}
-                            </p>
-                          </div>
-
-                          {/* Outcome */}
-                          <div className="bg-gradient-subtle rounded-xl p-6 border border-mint/10">
-                            <div className="flex items-start gap-4">
-                              <div className="p-3 rounded-full bg-white shadow-sm text-mint">
-                                <Trophy className="w-6 h-6" />
+                          
+                           <div>
+                              <h3 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-3">Key Deliverables</h3>
+                              <div className="flex flex-wrap gap-1.5">
+                                {study.deliverables.map((item, i) => (
+                                  <Badge key={i} variant="secondary" className="px-2 py-0.5 text-xs font-medium">
+                                    {item}
+                                  </Badge>
+                                ))}
                               </div>
-                              <div>
-                                <h3 className="text-lg font-bold text-foreground mb-2">Outcome & Impact</h3>
-                                <p className="text-foreground/80 leading-relaxed font-medium">
+                           </div>
+                        </div>
+
+                        {/* Accordion Section - Main Story */}
+                        <div className="p-6 md:p-8">
+                          <Accordion type="single" collapsible defaultValue="outcome" className="w-full">
+                            {/* Challenge */}
+                            <AccordionItem value="challenge">
+                            <AccordionTrigger className="text-base md:text-lg font-bold text-foreground hover:no-underline">
+                                <div className="flex items-center gap-3">
+                                  <Target className="w-4 h-4 text-melon" />
+                                  The Challenge
+                                </div>
+                              </AccordionTrigger>
+                              <AccordionContent className="pt-2">
+                                <p className="text-muted-foreground text-sm md:text-base leading-relaxed">
+                                  {study.challenge}
+                                </p>
+                              </AccordionContent>
+                            </AccordionItem>
+
+                            {/* Approach */}
+                            <AccordionItem value="approach">
+                            <AccordionTrigger className="text-base md:text-lg font-bold text-foreground hover:no-underline">
+                                <div className="flex items-center gap-3">
+                                  <Zap className="w-4 h-4 text-mint" />
+                                  Our Approach
+                                </div>
+                              </AccordionTrigger>
+                              <AccordionContent className="pt-2">
+                                <p className="text-muted-foreground text-sm md:text-base leading-relaxed">
+                                  {study.approach}
+                                </p>
+                              </AccordionContent>
+                            </AccordionItem>
+
+                            {/* Outcome */}
+                            <AccordionItem value="outcome">
+                            <AccordionTrigger className="text-base md:text-lg font-bold text-foreground hover:no-underline">
+                                 <div className="flex items-center gap-3">
+                                  <Trophy className="w-4 h-4 text-yellow-500" />
+                                  Outcome & Impact
+                                </div>
+                              </AccordionTrigger>
+                              <AccordionContent className="pt-2">
+                                <p className="text-foreground/80 text-sm md:text-base leading-relaxed font-medium">
                                   {study.outcome}
                                 </p>
+                              </AccordionContent>
+                            </AccordionItem>
+                          </Accordion>
+                        </div>
+                    </div>
+                   ) : (
+                    <div className="flex flex-col lg:flex-row">
+                        {/* Left Sidebar - Meta Info */}
+                        <div className="lg:w-1/3 bg-muted/30 p-8 lg:p-10 border-b lg:border-b-0 lg:border-r border-border/50 flex flex-col justify-between">
+                           <div>
+                             <div className="mb-6">
+                               <h2 className="text-2xl font-serif font-bold text-foreground mb-2">{study.company}</h2>
+                               <p className="text-primary font-medium">{study.industry}</p>
+                             </div>
+                             
+                             <div className="mb-8">
+                               <h3 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground mb-3">Snapshot</h3>
+                               <p className="text-foreground/80 leading-relaxed text-sm">
+                                 {study.snapshot}
+                               </p>
+                             </div>
+                           </div>
+                          
+                           <div>
+                              <h3 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground mb-4">Key Deliverables</h3>
+                              <div className="flex flex-wrap gap-2">
+                                {study.deliverables.map((item, i) => (
+                                  <Badge key={i} variant="secondary" className="px-3 py-1 font-medium">
+                                    {item}
+                                  </Badge>
+                                ))}
+                              </div>
+                           </div>
+                        </div>
+
+                        {/* Right Content - Main Story */}
+                        <div className="lg:w-2/3 p-8 lg:p-10 space-y-8">
+                            {/* Challenge */}
+                            <div className="relative pl-6 border-l-2 border-melon/30">
+                              <div className="absolute -left-[9px] top-0 bg-background">
+                                <Target className="w-4 h-4 text-melon" />
+                              </div>
+                              <h3 className="text-lg font-bold text-foreground mb-2 flex items-center gap-2">
+                                The Challenge
+                              </h3>
+                              <p className="text-muted-foreground leading-relaxed">
+                                {study.challenge}
+                              </p>
+                            </div>
+
+                            {/* Approach */}
+                            <div className="relative pl-6 border-l-2 border-mint/30">
+                              <div className="absolute -left-[9px] top-0 bg-background">
+                                <Zap className="w-4 h-4 text-mint" />
+                              </div>
+                              <h3 className="text-lg font-bold text-foreground mb-2 flex items-center gap-2">
+                                Our Approach
+                              </h3>
+                              <p className="text-muted-foreground leading-relaxed">
+                                {study.approach}
+                              </p>
+                            </div>
+
+                            {/* Outcome */}
+                            <div className="bg-gradient-subtle rounded-xl p-6 border border-mint/10">
+                              <div className="flex items-start gap-4">
+                                <div className="p-3 rounded-full bg-white shadow-sm text-mint">
+                                  <Trophy className="w-6 h-6" />
+                                </div>
+                                <div>
+                                  <h3 className="text-lg font-bold text-foreground mb-2">Outcome & Impact</h3>
+                                  <p className="text-foreground/80 leading-relaxed font-medium">
+                                    {study.outcome}
+                                  </p>
+                                </div>
                               </div>
                             </div>
-                          </div>
-                      </div>
-                   </div>
+                        </div>
+                    </div>
+                   )}
                 </Card>
               </motion.div>
             ))}
