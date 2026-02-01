@@ -71,7 +71,7 @@ const ProjectsPage = () => {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="max-w-3xl mx-auto text-center"
+              className="max-w-3xl mx-auto text-left md:text-center"
             >
               <span className="text-primary font-medium text-xs md:text-sm uppercase tracking-wider">Our Projects</span>
               <h1 className="font-serif text-[28px] leading-tight md:text-5xl font-bold mt-4 mb-6">

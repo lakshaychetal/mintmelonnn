@@ -54,20 +54,20 @@ const CaseStudiesPage = () => {
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="pt-32 pb-20 bg-gradient-subtle relative overflow-hidden">
+        <section className="pt-24 pb-12 md:pt-32 md:pb-20 bg-gradient-subtle relative overflow-hidden">
           <div className="absolute top-20 right-0 w-[400px] h-[400px] bg-mint-light rounded-full blur-3xl opacity-40" />
           <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 relative z-10">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="max-w-3xl mx-auto text-center"
+              className="max-w-3xl mx-auto text-left md:text-center"
             >
-              <span className="text-primary font-medium text-sm uppercase tracking-wider">Case Studies</span>
-              <h1 className="font-serif text-4xl md:text-5xl font-bold mt-4 mb-6">
+              <span className="text-primary font-medium text-xs md:text-sm uppercase tracking-wider">Case Studies</span>
+              <h1 className="font-serif text-[28px] leading-tight md:text-5xl font-bold mt-4 mb-6">
                 Real World <span className="text-gradient-mint">Success Stories</span>
               </h1>
-              <p className="text-lg text-muted-foreground">
+              <p className="text-sm md:text-lg text-muted-foreground">
                 Discover how we've helped diverse businesses overcome challenges and 
                 achieve remarkable growth through our tailored solutions.
               </p>

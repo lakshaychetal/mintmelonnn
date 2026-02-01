@@ -64,7 +64,7 @@ const ServicesPage = () => {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="max-w-3xl mx-auto text-center"
+              className="max-w-3xl mx-auto text-left md:text-center"
             >
               <span className="text-primary font-medium text-xs md:text-sm uppercase tracking-wider">Our Services</span>
               <h1 className="font-serif text-[28px] leading-tight md:text-5xl font-bold mt-4 mb-6">
@@ -83,7 +83,8 @@ const ServicesPage = () => {
           <section
             key={service.id}
             id={service.id}
-            className={`py-20 ${index % 2 === 1 ? "bg-secondary/20" : ""}`}
+            className={`py-12 md:py-20 ${index % 2 === 1 ? "bg-secondary/20" : ""}`}
+            // className={`py-20 ${index % 2 === 1 ? "bg-secondary/20" : ""}`}
           >
             <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
               <div className={`grid lg:grid-cols-2 gap-16 items-center ${index % 2 === 1 ? "lg:flex-row-reverse" : ""}`}>

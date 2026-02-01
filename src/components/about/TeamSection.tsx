@@ -223,19 +223,19 @@ const TeamMemberCard = ({ member }: { member: typeof teamMembers[0] }) => {
 
 const TeamSection = () => {
   return (
-    <section className="py-12 md:py-20 overflow-hidden">
+    <section className="py-12 md:py-20 bg-secondary/20 overflow-hidden">
       <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-10 md:mb-16"
+          className="text-left md:text-center mb-10 md:mb-16"
         >
           <span className="text-primary font-medium text-xs md:text-sm uppercase tracking-wider">Leadership Team</span>
           <h2 className="font-serif text-2xl md:text-4xl font-bold mt-2 md:mt-3 mb-3 md:mb-4">
             Passionate to Work With <span className="text-gradient-mint">Enterprising Minds</span>
           </h2>
-          <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto">
+          <p className="text-muted-foreground text-sm md:text-base max-w-2xl md:mx-auto">
             Our leadership team brings decades of combined experience across technology, business consulting, and digital marketing.
           </p>
         </motion.div>

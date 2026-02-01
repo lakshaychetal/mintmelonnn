@@ -25,7 +25,7 @@ const AboutPage = () => {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="max-w-3xl mx-auto text-center"
+              className="max-w-3xl mx-auto text-left md:text-center"
             >
               <span className="text-primary font-medium text-xs md:text-sm uppercase tracking-wider">About Us</span>
               <h1 className="font-serif text-[28px] leading-tight md:text-5xl font-bold mt-4 mb-6">
@@ -126,7 +126,7 @@ const AboutPage = () => {
                 initial={{ opacity: 0, x: -30 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
-                className="text-center md:text-left"
+                className="text-left md:text-left"
               >
                 <span className="text-melon font-bold text-xs md:text-sm uppercase tracking-wider">Why Choose Us</span>
                 <h2 className="font-serif text-2xl md:text-5xl font-bold mt-3 mb-6 md:mb-8">
@@ -163,7 +163,7 @@ const AboutPage = () => {
                   <div className="absolute inset-0 bg-gradient-melon rounded-3xl transform rotate-3 opacity-20" />
                   <div className="absolute inset-4 bg-gradient-mint rounded-3xl transform -rotate-2 opacity-15" />
                   <div className="relative h-full bg-card rounded-3xl border border-melon/20 p-4 md:p-8 flex flex-col justify-center shadow-melon">
-                    <div className="grid grid-cols-2 gap-2 md:gap-6 text-left md:text-center">
+                    <div className="grid grid-cols-2 gap-2 md:gap-6 text-center">
                       {[
                         { value: "100+", label: "Happy Clients" },
                         { value: "500+", label: "Training Sessions" },

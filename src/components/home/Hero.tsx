@@ -101,7 +101,7 @@ const Hero = () => {
             className="mt-8 md:mt-32 max-w-3xl mx-auto w-full overflow-hidden"
           >
            {/* Desktop Grid / Mobile Compact Grid */}
-           <div className="grid grid-cols-3 gap-2 md:grid-cols-3 md:gap-12 pb-1 md:pb-0">
+           <div className="grid grid-cols-3 gap-2 md:grid-cols-3 md:gap-12 pb-8 md:pb-0">
             {[
               { value: "100+", label: "Clients Served" },
               { value: "500+", label: "Training Sessions" },
