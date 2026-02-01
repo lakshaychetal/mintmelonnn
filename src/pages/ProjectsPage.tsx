@@ -64,7 +64,7 @@ const ProjectsPage = () => {
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="pt-32 pb-20 bg-gradient-subtle relative overflow-hidden">
+        <section className="pt-24 pb-12 md:pt-32 md:pb-20 bg-gradient-subtle relative overflow-hidden">
           <div className="absolute top-20 right-0 w-[400px] h-[400px] bg-mint-light rounded-full blur-3xl opacity-40" />
           <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 relative z-10">
             <motion.div
@@ -73,11 +73,11 @@ const ProjectsPage = () => {
               transition={{ duration: 0.6 }}
               className="max-w-3xl mx-auto text-center"
             >
-              <span className="text-primary font-medium text-sm uppercase tracking-wider">Our Projects</span>
-              <h1 className="font-serif text-4xl md:text-5xl font-bold mt-4 mb-6">
+              <span className="text-primary font-medium text-xs md:text-sm uppercase tracking-wider">Our Projects</span>
+              <h1 className="font-serif text-[28px] leading-tight md:text-5xl font-bold mt-4 mb-6">
                 Signature <span className="text-gradient-mint">Engagements</span>
               </h1>
-              <p className="text-lg text-muted-foreground">
+              <p className="text-sm md:text-lg text-muted-foreground">
                 Explore the breadth of our work across industries, where we've partnered with visionary leaders to build, scale, and transform businesses.
               </p>
             </motion.div>
@@ -85,7 +85,7 @@ const ProjectsPage = () => {
         </section>
 
         {/* Projects Sections */}
-        <section className="py-20 space-y-32">
+        <section className="py-12 md:py-20 space-y-16 md:space-y-24">
           {projectCategories.map((category, catIndex) => (
             <div key={catIndex} className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
               <motion.div 
@@ -93,16 +93,16 @@ const ProjectsPage = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5 }}
-                className={`mb-12 border-l-4 ${category.color === 'melon' ? 'border-melon' : 'border-primary'} pl-6`}
+                className={`mb-8 md:mb-12 border-l-4 ${category.color === 'melon' ? 'border-melon' : 'border-primary'} pl-4 md:pl-6`}
               >
                 <div className="flex items-center gap-3 mb-2">
-                  <category.icon className={`w-6 h-6 ${category.color === 'melon' ? 'text-melon' : 'text-mint'}`} />
-                  <h2 className="text-3xl font-serif font-bold">{category.title}</h2>
+                  <category.icon className={`w-5 h-5 md:w-6 md:h-6 ${category.color === 'melon' ? 'text-melon' : 'text-mint'}`} />
+                  <h2 className="text-2xl md:text-3xl font-serif font-bold">{category.title}</h2>
                 </div>
-                <p className="text-muted-foreground text-lg">{category.description}</p>
+                <p className="text-muted-foreground text-sm md:text-lg">{category.description}</p>
               </motion.div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
                 {category.projects.map((project, index) => (
                   <motion.div
                     key={index}
@@ -113,14 +113,14 @@ const ProjectsPage = () => {
                   >
                     <Card className="h-full border border-border/50 bg-card hover:shadow-lg transition-all duration-300 group overflow-hidden">
                       <div className={`h-1.5 w-full ${category.color === 'melon' ? 'bg-gradient-melon' : 'bg-gradient-mint'}`} />
-                      <div className="p-8 flex flex-col h-full">
+                      <div className="p-6 md:p-8 flex flex-col h-full">
                         <div className="mb-4">
-                          <h3 className={`font-bold text-xl text-foreground mb-2 transition-colors ${category.color === 'melon' ? 'group-hover:text-melon' : 'group-hover:text-primary'}`}>{project.client}</h3>
-                          <Badge variant="secondary" className={`font-medium ${category.color === 'melon' ? 'bg-melon-light text-melon-dark' : 'bg-secondary/50 text-secondary-foreground'}`}>
+                          <h3 className={`font-bold text-lg md:text-xl text-foreground mb-2 transition-colors ${category.color === 'melon' ? 'group-hover:text-melon' : 'group-hover:text-primary'}`}>{project.client}</h3>
+                          <Badge variant="secondary" className={`font-medium text-xs ${category.color === 'melon' ? 'bg-melon-light text-melon-dark' : 'bg-secondary/50 text-secondary-foreground'}`}>
                              {project.title}
                           </Badge>
                         </div>
-                        <p className="text-muted-foreground leading-relaxed text-sm">
+                        <p className="text-muted-foreground leading-relaxed text-xs md:text-sm">
                           {project.description}
                         </p>
                       </div>

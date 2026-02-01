@@ -48,11 +48,11 @@ const ContactPage = () => {
   };
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen overflow-x-hidden">
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="pt-32 pb-20 bg-gradient-subtle relative overflow-hidden">
+        <section className="pt-24 pb-12 md:pt-32 md:pb-20 bg-gradient-subtle relative overflow-hidden">
           <div className="absolute top-20 right-0 w-[400px] h-[400px] bg-mint-light rounded-full blur-3xl opacity-40" />
           <div className="container mx-auto px-4 relative z-10">
             <motion.div
@@ -61,8 +61,8 @@ const ContactPage = () => {
               transition={{ duration: 0.6 }}
               className="max-w-3xl mx-auto text-center"
             >
-              <span className="text-primary font-medium text-sm uppercase tracking-wider">Contact Us</span>
-              <h1 className="font-serif text-4xl md:text-5xl font-bold mt-4 mb-6">
+              <span className="text-primary font-medium text-xs md:text-sm uppercase tracking-wider">Contact Us</span>
+              <h1 className="font-serif text-[28px] leading-tight md:text-5xl font-bold mt-4 mb-6">
                 Let's Start a{" "}
                 <span
                   role="button"
@@ -88,21 +88,21 @@ const ContactPage = () => {
         </section>
 
         {/* Contact Form & Info */}
-        <section className="py-20">
+        <section className="py-12 md:py-20">
           <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
-            <div className="flex flex-col gap-16">
+            <div className="flex flex-col gap-12 md:gap-16">
               
               {/* Row 1: Form & Quick Contact Details */}
-              <div className="flex flex-col gap-16">
+              <div className="grid lg:grid-cols-2 gap-8 md:gap-16">
                 {/* Form */}
                 <motion.div
                   initial={{ opacity: 0, x: -30 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                 >
-                  <h2 className="font-serif text-2xl font-bold mb-6">Send Us a Message</h2>
-                  <form onSubmit={handleSubmit} className="space-y-6">
-                    <div className="grid md:grid-cols-2 gap-6">
+                  <h2 className="font-serif text-xl md:text-2xl font-bold mb-4 md:mb-6">Send Us a Message</h2>
+                  <form onSubmit={handleSubmit} className="space-y-4 md:space-y-6">
+                    <div className="grid md:grid-cols-2 gap-4 md:gap-6">
                       <div>
                         <label htmlFor="name" className="block text-sm font-medium mb-2">
                           Full Name *
@@ -134,7 +134,7 @@ const ContactPage = () => {
                       </div>
                     </div>
 
-                    <div className="grid md:grid-cols-2 gap-6">
+                    <div className="grid md:grid-cols-2 gap-4 md:gap-6">
                       <div>
                         <label htmlFor="phone" className="block text-sm font-medium mb-2">
                           Phone Number
@@ -220,9 +220,9 @@ const ContactPage = () => {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                 >
-                  <h2 className="font-serif text-2xl font-bold mb-6">Get in Touch</h2>
+                  <h2 className="font-serif text-xl md:text-2xl font-bold mb-4 md:mb-6">Get in Touch</h2>
                   
-                  <div className="space-y-6">
+                  <div className="space-y-4 md:space-y-6">
                     <div className="flex items-start gap-4 p-4 rounded-xl bg-secondary/30">
                       <div className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center flex-shrink-0">
                         <Mail className="w-5 h-5 text-primary" />
