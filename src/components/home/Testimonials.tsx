@@ -63,7 +63,7 @@ const Testimonials = () => {
   }, [api, isHovered]);
 
   return (
-    <section className="py-32 bg-background overflow-hidden">
+    <section className="py-12 md:py-20 bg-background overflow-hidden">
       {/* 1440px Grid Alignment */}
       <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
         
@@ -75,11 +75,11 @@ const Testimonials = () => {
           transition={{ duration: 0.6 }}
           className="text-left md:text-center max-w-2xl md:mx-auto mb-10 md:mb-16"
         >
-          <span className="text-primary font-bold text-[10px] md:text-xs uppercase tracking-[0.2em]">Testimonials</span>
-          <h2 className="font-serif text-2xl md:text-4xl font-bold mt-3 mb-4 tracking-tight">
+          <span className="text-primary font-bold text-xs md:text-xs uppercase tracking-[0.2em]">Testimonials</span>
+          <h2 className="font-serif text-3xl md:text-4xl font-bold mt-3 mb-4 tracking-tight">
             What Our Clients Say
           </h2>
-          <p className="text-muted-foreground text-xs md:text-base">
+          <p className="text-muted-foreground text-sm md:text-base">
             Don't just take our word for it. Here's what our partners have to say about working with us.
           </p>
         </motion.div>

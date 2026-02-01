@@ -34,7 +34,7 @@ const services = [
 
 const Services = () => {
   return (
-    <section className="pt-8 pb-12 md:py-32 bg-background overflow-hidden">
+    <section className="py-12 md:py-20 bg-background overflow-hidden">
       <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -42,11 +42,11 @@ const Services = () => {
           viewport={{ once: true }}
           className="text-left md:text-center max-w-2xl md:mx-auto mb-10 md:mb-20"
         >
-          <span className="text-primary font-bold text-[10px] md:text-xs uppercase tracking-[0.2em]">What We Do</span>
-          <h2 className="font-serif text-2xl md:text-5xl font-bold mt-3 mb-4 md:mb-6 tracking-tight">
+          <span className="text-primary font-bold text-xs md:text-xs uppercase tracking-[0.2em]">What We Do</span>
+          <h2 className="font-serif text-3xl md:text-5xl font-bold mt-3 mb-4 md:mb-6 tracking-tight">
             Three Pillars of Your Growth
           </h2>
-          <p className="text-muted-foreground text-sm md:text-lg">
+          <p className="text-muted-foreground text-base md:text-lg">
             Comprehensive solutions designed to empower your business at every stage of its journey.
           </p>
         </motion.div>
@@ -92,20 +92,20 @@ const Services = () => {
                     <div className={`w-10 h-10 rounded-lg flex items-center justify-center shrink-0 transition-colors duration-300 ${service.color === "melon" ? "bg-melon-light text-melon" : "bg-secondary text-primary group-data-[state=open]:bg-melon-light group-data-[state=open]:text-melon"}`}>
                       <service.icon className="w-5 h-5" />
                     </div>
-                    <span className="font-serif text-base font-bold">{service.title}</span>
+                    <span className="font-serif text-lg font-bold">{service.title}</span>
                   </div>
                 </AccordionTrigger>
                 <AccordionContent className="pb-4">
-                  <p className="text-muted-foreground text-xs leading-relaxed mb-4">{service.description}</p>
+                  <p className="text-muted-foreground text-sm leading-relaxed mb-4">{service.description}</p>
                   <ul className="space-y-2 mb-4">
                     {service.features.map((feature) => (
-                      <li key={feature} className="flex items-center gap-3 text-xs font-medium text-foreground">
+                      <li key={feature} className="flex items-center gap-3 text-sm font-medium text-foreground">
                         <div className="w-1.5 h-1.5 rounded-full bg-primary group-data-[state=open]:bg-melon transition-colors duration-300" />
                         {feature}
                       </li>
                     ))}
                   </ul>
-                  <Link to="/services" className="group/link inline-flex items-center text-xs font-bold text-primary group-data-[state=open]:text-melon transition-colors duration-300">
+                  <Link to="/services" className="group/link inline-flex items-center text-sm font-bold text-primary group-data-[state=open]:text-melon transition-colors duration-300">
                     Learn More
                     <ArrowRight className="ml-2 w-3.5 h-3.5 transition-transform duration-300 group-hover/link:translate-x-1" />
                   </Link>

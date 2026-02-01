@@ -18,7 +18,7 @@ const Hero = () => {
             className="flex w-fit mx-auto md:w-auto md:inline-flex items-center gap-2 bg-secondary px-4 py-1.5 rounded-full mb-8"
           >
             <Sparkles className="w-3.5 h-3.5 text-primary" />
-            <span className="text-[10px] md:text-sm font-semibold text-secondary-foreground uppercase tracking-wider text-[hsl(150,60%,55%)]">
+            <span className="text-xs md:text-sm font-semibold text-secondary-foreground uppercase tracking-wider text-[hsl(150,60%,55%)]">
               Trusted by 100+ Businesses
             </span>
           </motion.div>
@@ -26,7 +26,7 @@ const Hero = () => {
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            className="font-serif text-[28px] leading-tight md:text-6xl lg:text-7xl font-bold md:leading-[1.1] mb-6 tracking-tight"
+            className="font-serif text-3xl leading-tight md:text-6xl lg:text-7xl font-bold md:leading-[1.1] mb-6 tracking-tight"
           >
             Empowering <span className="text-gradient-mint">Businesses</span>,{" "}
             <span className="text-melon">Leaders</span>, and Brands for{" "}
@@ -41,7 +41,7 @@ const Hero = () => {
           <motion.p
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-sm md:text-xl text-muted-foreground max-w-2xl md:mx-auto mb-10 leading-relaxed"
+            className="text-base md:text-xl text-muted-foreground max-w-2xl md:mx-auto mb-10 leading-relaxed"
           >
             Strategic consulting, transformative training, and digital marketing solutions 
             that drive measurable results for startups and enterprises alike.
