@@ -88,15 +88,11 @@ const Footer = () => {
             <ul className="space-y-5 flex flex-col items-center md:items-start">
               <li className="flex items-center gap-4 text-background/60 text-base">
                 <Mail className="w-5 h-5 text-melon" />
-                hello@mintmelon.in
-              </li>
-              <li className="flex items-center gap-4 text-background/60 text-base">
-                <Phone className="w-5 h-5 text-melon" />
-                +91 98765 43210
+                Info@mintmelon.in
               </li>
               <li className="flex items-center gap-4 text-background/60 text-base text-center md:text-left">
                 <MapPin className="w-5 h-5 text-melon shrink-0" />
-                Mumbai, Maharashtra, India
+                Thiruvananthapuram, Kerala, India
               </li>
             </ul>
             <div className="flex gap-4 mt-8 md:mt-10 justify-center md:justify-start">

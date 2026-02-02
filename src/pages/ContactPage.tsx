@@ -165,19 +165,11 @@ const ContactPage = () => {
           </div>
           <div>
             <h4 className="font-semibold mb-1">Email Us</h4>
-            <p className="text-muted-foreground text-sm">hello@mintmelon.in</p>
+            <p className="text-muted-foreground text-sm">Info@mintmelon.in</p>
           </div>
         </div>
 
-        <div className="flex items-start gap-4 p-4 rounded-xl bg-secondary/30">
-          <div className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center flex-shrink-0">
-            <Phone className="w-5 h-5 text-primary" />
-          </div>
-          <div>
-            <h4 className="font-semibold mb-1">Call Us</h4>
-            <p className="text-muted-foreground text-sm">+91 98765 43210</p>
-          </div>
-        </div>
+        
 
         <div className="flex items-start gap-4 p-4 rounded-xl bg-secondary/30">
           <div className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center flex-shrink-0">
@@ -186,8 +178,8 @@ const ContactPage = () => {
           <div>
             <h4 className="font-semibold mb-1">Visit Us</h4>
             <p className="text-muted-foreground text-sm">
-              123 Business Park, Andheri East<br />
-              Mumbai, Maharashtra 400059, India
+               KSUM, CDAC Building<br />
+              Thiruvananthapuram, Kerala - 695581, India
             </p>
           </div>
         </div>
