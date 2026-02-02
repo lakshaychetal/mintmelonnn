@@ -31,7 +31,7 @@ const AboutPage = () => {
               <h1 className="font-serif text-[28px] leading-tight md:text-5xl font-bold mt-4 mb-6">
                 Our Story of <span className="text-gradient-mint">Growth</span> & <span className="text-melon">Innovation</span>
               </h1>
-              <p className="text-sm md:text-lg text-muted-foreground px-2">
+              <p className="text-sm md:text-lg text-muted-foreground">
                 MintMelon Business Consulting LLP was founded with a vision to empower businesses 
                 of all sizes to achieve their full potential through strategic consulting and innovative solutions.
               </p>
@@ -40,7 +40,7 @@ const AboutPage = () => {
         </section>
 
         {/* Mission & Vision */}
-        <section className="py-12 md:py-20">
+        <section className="py-12 md:py-20 overflow-hidden">
           <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
             <div className="grid md:grid-cols-2 gap-8 md:gap-12">
               <motion.div
@@ -54,7 +54,7 @@ const AboutPage = () => {
                   <Target className="w-5 h-5 md:w-7 md:h-7 text-primary-foreground" />
                 </div>
                 <h2 className="font-serif text-xl md:text-2xl font-bold mb-3 md:mb-4">Our Mission</h2>
-                <p className="text-muted-foreground text-xs md:text-base leading-relaxed">
+                <p className="text-muted-foreground text-sm md:text-base leading-relaxed">
                   To provide comprehensive business consulting, training, and digital marketing solutions 
                   that enable organizations to navigate challenges, seize opportunities, and achieve 
                   sustainable growth in an ever-evolving business landscape.
@@ -72,7 +72,7 @@ const AboutPage = () => {
                   <Eye className="w-5 h-5 md:w-7 md:h-7 text-accent-foreground" />
                 </div>
                 <h2 className="font-serif text-xl md:text-2xl font-bold mb-3 md:mb-4">Our Vision</h2>
-                <p className="text-muted-foreground text-xs md:text-base leading-relaxed">
+                <p className="text-muted-foreground text-sm md:text-base leading-relaxed">
                   To be the most trusted partner for businesses seeking transformation and growth, 
                   recognized for our innovative approaches, exceptional results, and commitment to 
                   empowering leaders and organizations across India and beyond.
@@ -83,7 +83,7 @@ const AboutPage = () => {
         </section>
 
         {/* Our Values */}
-        <section className="py-12 md:py-20 bg-secondary/20">
+        <section className="py-12 md:py-20 bg-secondary/20 overflow-hidden">
           <div className="container mx-auto px-4">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -111,7 +111,7 @@ const AboutPage = () => {
                     <value.icon className="w-6 h-6 md:w-8 md:h-8 text-primary" />
                   </div>
                   <h3 className="font-serif text-base md:text-lg font-semibold mb-1 md:mb-2">{value.title}</h3>
-                  <p className="text-muted-foreground text-[10px] md:text-sm leading-tight md:leading-normal">{value.description}</p>
+                  <p className="text-muted-foreground text-xs md:text-sm leading-tight md:leading-normal">{value.description}</p>
                 </motion.div>
               ))}
             </div>

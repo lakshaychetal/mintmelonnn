@@ -77,7 +77,7 @@ const ProjectsPage = () => {
               <h1 className="font-serif text-[28px] leading-tight md:text-5xl font-bold mt-4 mb-6">
                 Signature <span className="text-gradient-mint">Engagements</span>
               </h1>
-              <p className="text-sm md:text-lg text-muted-foreground">
+              <p className="text-base md:text-lg text-muted-foreground">
                 Explore the breadth of our work across industries, where we've partnered with visionary leaders to build, scale, and transform businesses.
               </p>
             </motion.div>

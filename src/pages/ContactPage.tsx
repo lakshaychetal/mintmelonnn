@@ -299,7 +299,7 @@ const ContactPage = () => {
                   Conversation
                 </span>
               </h1>
-              <p className="text-lg text-muted-foreground">
+              <p className="text-base md:text-lg text-muted-foreground">
                 Ready to transform your business? Get in touch with our team to schedule 
                 a free consultation and discover how we can help you grow.
               </p>
