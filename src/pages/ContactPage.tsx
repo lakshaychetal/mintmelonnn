@@ -18,7 +18,6 @@ const ContactPage = () => {
     email: "",
     phone: "",
     company: "",
-    service: "",
     message: "",
   });
 
@@ -39,9 +38,9 @@ const ContactPage = () => {
       email: "",
       phone: "",
       company: "",
-      service: "",
       message: "",
-    });
+    })
+      ;
     setIsSubmitting(false);
   };
 
@@ -119,25 +118,6 @@ const ContactPage = () => {
         </div>
 
         <div>
-          <label htmlFor="service" className="block text-sm font-medium mb-2">
-            Service Interested In
-          </label>
-          <select
-            id="service"
-            name="service"
-            value={formData.service}
-            onChange={handleChange}
-            className="w-full h-12 px-4 rounded-lg border border-input bg-background text-foreground"
-          >
-            <option value="">Select a service</option>
-            <option value="consulting">Business Consulting</option>
-            <option value="training">Corporate Training</option>
-            <option value="marketing">Digital Marketing</option>
-            <option value="multiple">Multiple Services</option>
-          </select>
-        </div>
-
-        <div>
           <label htmlFor="message" className="block text-sm font-medium mb-2">
             Your Message *
           </label>
@@ -186,7 +166,6 @@ const ContactPage = () => {
           <div>
             <h4 className="font-semibold mb-1">Email Us</h4>
             <p className="text-muted-foreground text-sm">hello@mintmelon.in</p>
-            <p className="text-muted-foreground text-sm">info@mintmelon.in</p>
           </div>
         </div>
 
@@ -197,7 +176,6 @@ const ContactPage = () => {
           <div>
             <h4 className="font-semibold mb-1">Call Us</h4>
             <p className="text-muted-foreground text-sm">+91 98765 43210</p>
-            <p className="text-muted-foreground text-sm">+91 98765 43211</p>
           </div>
         </div>
 
@@ -214,16 +192,7 @@ const ContactPage = () => {
           </div>
         </div>
 
-        <div className="flex items-start gap-4 p-4 rounded-xl bg-secondary/30">
-          <div className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center flex-shrink-0">
-            <Clock className="w-5 h-5 text-primary" />
-          </div>
-          <div>
-            <h4 className="font-semibold mb-1">Business Hours</h4>
-            <p className="text-muted-foreground text-sm">Monday - Friday: 9:00 AM - 6:00 PM</p>
-            <p className="text-muted-foreground text-sm">Saturday: 10:00 AM - 2:00 PM</p>
-          </div>
-        </div>
+        
       </div>
     </motion.div>
   );
@@ -250,13 +219,13 @@ const ContactPage = () => {
       <h4 className="font-serif text-xl font-bold mb-6">Follow Us</h4>
       <div className="flex gap-4 justify-center md:justify-start">
         {[
-          { icon: Linkedin, label: "LinkedIn" },
-          { icon: Twitter, label: "Twitter" },
-          { icon: Instagram, label: "Instagram" },
-        ].map(({ icon: Icon, label }) => (
+          { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/company/mintmelon" },
+          { icon: Twitter, label: "Twitter", href: "#" },
+          { icon: Instagram, label: "Instagram", href: "https://www.instagram.com/mintmelon.consulting?igsh=MzVucXc4bjI5ZTVj" },
+        ].map(({ icon: Icon, label, href }) => (
           <a
             key={label}
-            href="#"
+            href={href}
             aria-label={label}
             className="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors shadow-sm"
           >

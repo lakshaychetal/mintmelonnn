@@ -103,7 +103,7 @@ const Footer = () => {
               {[
                 { Icon: Linkedin, href: "https://www.linkedin.com/company/mintmelon" },
                 { Icon: Twitter, href: "#" },
-                { Icon: Instagram, href: "#" }
+                { Icon: Instagram, href: "https://www.instagram.com/mintmelon.consulting?igsh=MzVucXc4bjI5ZTVj" }
               ].map(({ Icon, href }, i) => (
                 <a key={i} href={href} target="_blank" rel="noopener noreferrer" className="w-11 h-11 rounded-xl bg-background/5 border border-background/10 flex items-center justify-center hover:bg-melon transition-all group">
                   <Icon className="w-5 h-5 group-hover:scale-110 transition-transform" />
