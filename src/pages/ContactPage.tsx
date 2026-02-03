@@ -189,22 +189,7 @@ const ContactPage = () => {
     </motion.div>
   );
 
-  const ConsultationBox = (
-    <div className="p-8 rounded-2xl bg-gradient-mint text-primary-foreground">
-      <h3 className="font-serif text-xl font-bold mb-2">Schedule a Free Consultation</h3>
-      <p className="text-primary-foreground/90 text-sm mb-6 max-w-sm">
-        Not sure where to start? Book a 30-minute call with our experts 
-        to discuss your needs and explore solutions.
-      </p>
-      <Button 
-        variant="secondary" 
-        className="bg-background text-primary hover:bg-background/90 font-medium px-6"
-        onClick={() => document.getElementById("name")?.focus()}
-      >
-        Book Now
-      </Button>
-    </div>
-  );
+
 
   const SocialLinks = (
     <div className="text-center md:text-left">
@@ -280,11 +265,7 @@ const ContactPage = () => {
                 {ContactInfo}
               </div>
             </section>
-            <section className="py-12 bg-background">
-              <div className="container mx-auto px-4">
-                {ConsultationBox}
-              </div>
-            </section>
+
             <section className="py-12 bg-secondary/20">
               <div className="container mx-auto px-4">
                 {SocialLinks}
@@ -294,20 +275,17 @@ const ContactPage = () => {
         ) : (
           <section className="py-12 md:py-20">
             <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16">
-              <div className="flex flex-col gap-12 md:gap-16">
-                
-                {/* Row 1: Form & Quick Contact Details */}
-                <div className="grid lg:grid-cols-2 gap-8 md:gap-16">
-                  {ContactForm}
-                  {ContactInfo}
+              <div className="grid lg:grid-cols-2 gap-12 md:gap-16 items-start">
+                {ContactForm}
+                <div className="hidden lg:block space-y-8 sticky top-24">
+                  <img 
+                    src="/pic_2.webp" 
+                    alt="Team Collaboration" 
+                    className="w-full h-full object-cover rounded-2xl shadow-sm"
+                  />
                 </div>
-
-                {/* Row 2: Follow Us & Free Consultation */}
-                <div className="grid md:grid-cols-2 gap-16 items-start">
-                  {ConsultationBox}
-                  {SocialLinks}
-                </div>
-
+                {ContactInfo}
+                {SocialLinks}
               </div>
             </div>
           </section>

@@ -165,9 +165,9 @@ const AboutPage = () => {
                   <div className="relative h-full bg-card rounded-3xl border border-melon/20 p-4 md:p-8 flex flex-col justify-center shadow-melon">
                     <div className="grid grid-cols-2 gap-2 md:gap-6 text-center">
                       {[
-                        { value: "100+", label: "Happy Clients" },
-                        { value: "500+", label: "Training Sessions" },
-                        { value: "50+", label: "Team Members" },
+                        { value: "20+", label: "Happy Clients" },
+                        { value: "50+", label: "Training Sessions" },
+                        { value: "5+", label: "Team Members" },
                         { value: "5+", label: "Years Experience" },
                       ].map((stat, i) => (
                         <div key={i} className="p-2 md:p-4">

@@ -20,6 +20,7 @@ const services = [
     ],
     industries: ["Startups", "MSMEs", "E-commerce", "Manufacturing"],
     color: "primary",
+    image: "/pic_4.webp",
   },
   {
     id: "training",
@@ -34,6 +35,7 @@ const services = [
     ],
     industries: ["Corporates", "Banks", "IT Companies", "Startups"],
     color: "melon",
+    image: "/pic_6.webp",
   },
   {
     id: "marketing",
@@ -48,6 +50,7 @@ const services = [
     ],
     industries: ["D2C Brands", "Service Providers", "Retail", "Healthcare"],
     color: "primary",
+    image: "/pic_5.webp",
   },
 ];
 
@@ -158,18 +161,12 @@ const ServicesPage = () => {
                   viewport={{ once: true }}
                   className={`hidden lg:block relative ${index % 2 === 1 ? "lg:order-1" : ""}`}
                 >
-                  <div className="aspect-square max-w-md mx-auto relative">
-                    <div className={`absolute inset-0 rounded-3xl transform rotate-3 opacity-20 ${
-                      service.color === "melon" ? "bg-gradient-melon" : "bg-gradient-mint"
-                    }`} />
-                    <div className="relative h-full bg-card rounded-3xl border border-border p-8 flex items-center justify-center">
-                      <div className="text-center">
-                        <service.icon className={`w-24 h-24 mx-auto mb-6 ${
-                          service.color === "melon" ? "text-melon" : "text-primary"
-                        }`} />
-                        <h3 className="font-serif text-xl font-semibold">{service.title}</h3>
-                      </div>
-                    </div>
+                  <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
+                     <img
+                       src={service.image}
+                       alt={service.title}
+                       className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
+                     />
                   </div>
                 </motion.div>
               </div>

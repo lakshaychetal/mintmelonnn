@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button";
 const teamMembers = [
   {
     name: "Dileepraj R",
-    role: "CEO & Managing Partner",
+    role: "CEO & Corporate Trainer",
     email: "dileepraj@mintmelon.in",
     linkedin: "https://www.linkedin.com/in/dileepraj-rajgopal/",
     photo: dileeprajPhoto,
