@@ -19,7 +19,7 @@ const Hero = () => {
           >
             <Sparkles className="w-3.5 h-3.5 text-primary" />
             <span className="text-xs md:text-sm font-semibold text-secondary-foreground uppercase tracking-wider text-[hsl(150,60%,55%)]">
-              Trusted by 100+ Businesses
+              Trusted by 20+ Businesses
             </span>
           </motion.div>
 
@@ -103,8 +103,8 @@ const Hero = () => {
            {/* Desktop Grid / Mobile Compact Grid */}
            <div className="grid grid-cols-3 gap-2 md:grid-cols-3 md:gap-12 pb-8 md:pb-0">
             {[
-              { value: "100+", label: "Clients Served" },
-              { value: "500+", label: "Training Sessions" },
+              { value: "20+", label: "Clients Served" },
+              { value: "50+", label: "Training Sessions" },
               { value: "95%", label: "Client Satisfaction" },
             ].map((stat, i) => (
               <div key={i} className="text-center p-2 md:p-6 rounded-2xl md:animated-border-card md:bg-card/50 flex flex-col justify-center">
